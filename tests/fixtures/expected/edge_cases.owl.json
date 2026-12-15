@@ -1,0 +1,643 @@
+{
+ "classes": [
+  {
+   "comment": null,
+   "curie": "ex:A",
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": "ex:name",
+     "id": "http://example.org/edge#A|dt|http://example.org/edge#name",
+     "inheritedFrom": null,
+     "label": "name",
+     "range": "xsd:string",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/edge#name"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/edge#A",
+   "label": "Alpha",
+   "uri": "http://example.org/edge#A"
+  },
+  {
+   "comment": null,
+   "curie": "ex:B",
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": "ex:rating",
+     "id": "http://example.org/edge#B|dt|http://example.org/edge#rating",
+     "inheritedFrom": null,
+     "label": "rating",
+     "range": "xsd:integer",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#integer",
+     "uri": "http://example.org/edge#rating"
+    },
+    {
+     "comment": null,
+     "curie": "ex:weight",
+     "id": "http://example.org/edge#B|dt|http://example.org/edge#weight",
+     "inheritedFrom": null,
+     "label": "weight",
+     "range": "xsd:decimal",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#decimal",
+     "uri": "http://example.org/edge#weight"
+    },
+    {
+     "comment": null,
+     "curie": "ex:name",
+     "id": "http://example.org/edge#B|dt|http://example.org/edge#name",
+     "inheritedFrom": "http://example.org/edge#A",
+     "label": "name",
+     "range": "xsd:string",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/edge#name"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/edge#B",
+   "label": "B",
+   "uri": "http://example.org/edge#B"
+  },
+  {
+   "comment": null,
+   "curie": "ex:C",
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": "ex:name",
+     "id": "http://example.org/edge#C|dt|http://example.org/edge#name",
+     "inheritedFrom": "http://example.org/edge#A",
+     "label": "name",
+     "range": "xsd:string",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/edge#name"
+    },
+    {
+     "comment": null,
+     "curie": "ex:rating",
+     "id": "http://example.org/edge#C|dt|http://example.org/edge#rating",
+     "inheritedFrom": "http://example.org/edge#B",
+     "label": "rating",
+     "range": "xsd:integer",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#integer",
+     "uri": "http://example.org/edge#rating"
+    },
+    {
+     "comment": null,
+     "curie": "ex:weight",
+     "id": "http://example.org/edge#C|dt|http://example.org/edge#weight",
+     "inheritedFrom": "http://example.org/edge#B",
+     "label": "weight",
+     "range": "xsd:decimal",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#decimal",
+     "uri": "http://example.org/edge#weight"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/edge#C",
+   "label": "C",
+   "uri": "http://example.org/edge#C"
+  },
+  {
+   "comment": null,
+   "curie": "ex:Colour",
+   "datatypes": [],
+   "enums": [
+    {
+     "comment": null,
+     "curie": "ex:Green",
+     "id": "http://example.org/edge#Colour|enum|http://example.org/edge#Green",
+     "label": "green",
+     "source": "individual",
+     "uri": "http://example.org/edge#Green"
+    },
+    {
+     "comment": null,
+     "curie": "ex:red",
+     "id": "http://example.org/edge#Colour|enum|http://example.org/edge#red",
+     "label": "red",
+     "source": "individual",
+     "uri": "http://example.org/edge#red"
+    }
+   ],
+   "id": "http://example.org/edge#Colour",
+   "label": "Colour",
+   "uri": "http://example.org/edge#Colour"
+  },
+  {
+   "comment": null,
+   "curie": "ex:D",
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": "ex:code",
+     "id": "http://example.org/edge#D|dt|http://example.org/edge#code",
+     "inheritedFrom": null,
+     "label": "code",
+     "range": null,
+     "rangeUri": null,
+     "uri": "http://example.org/edge#code"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/edge#D",
+   "label": "D",
+   "uri": "http://example.org/edge#D"
+  },
+  {
+   "comment": null,
+   "curie": "ex:Level",
+   "datatypes": [],
+   "enums": [
+    {
+     "comment": null,
+     "curie": "ex:Low",
+     "id": "http://example.org/edge#Level|enum|http://example.org/edge#Low",
+     "label": "Low",
+     "source": "oneOf",
+     "uri": "http://example.org/edge#Low"
+    },
+    {
+     "comment": null,
+     "curie": "ex:Mid",
+     "id": "http://example.org/edge#Level|enum|http://example.org/edge#Mid",
+     "label": "Mid",
+     "source": "oneOf",
+     "uri": "http://example.org/edge#Mid"
+    },
+    {
+     "comment": null,
+     "curie": "ex:High",
+     "id": "http://example.org/edge#Level|enum|http://example.org/edge#High",
+     "label": "High",
+     "source": "oneOf",
+     "uri": "http://example.org/edge#High"
+    }
+   ],
+   "id": "http://example.org/edge#Level",
+   "label": "Level",
+   "uri": "http://example.org/edge#Level"
+  },
+  {
+   "comment": null,
+   "curie": "ex:Loop1",
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": "ex:size",
+     "id": "http://example.org/edge#Loop1|dt|http://example.org/edge#size",
+     "inheritedFrom": null,
+     "label": "size",
+     "range": null,
+     "rangeUri": null,
+     "uri": "http://example.org/edge#size"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/edge#Loop1",
+   "label": "Loop1",
+   "uri": "http://example.org/edge#Loop1"
+  },
+  {
+   "comment": null,
+   "curie": "ex:Loop2",
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": "ex:size",
+     "id": "http://example.org/edge#Loop2|dt|http://example.org/edge#size",
+     "inheritedFrom": "http://example.org/edge#Loop1",
+     "label": "size",
+     "range": null,
+     "rangeUri": null,
+     "uri": "http://example.org/edge#size"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/edge#Loop2",
+   "label": "Loop2",
+   "uri": "http://example.org/edge#Loop2"
+  },
+  {
+   "comment": null,
+   "curie": "ex:Size",
+   "datatypes": [],
+   "enums": [
+    {
+     "comment": null,
+     "curie": "S",
+     "id": "http://example.org/edge#Size|enum|S",
+     "label": "S",
+     "source": "oneOf",
+     "uri": "S"
+    },
+    {
+     "comment": null,
+     "curie": "M",
+     "id": "http://example.org/edge#Size|enum|M",
+     "label": "M",
+     "source": "oneOf",
+     "uri": "M"
+    },
+    {
+     "comment": null,
+     "curie": "L",
+     "id": "http://example.org/edge#Size|enum|L",
+     "label": "L",
+     "source": "oneOf",
+     "uri": "L"
+    },
+    {
+     "comment": null,
+     "curie": "3",
+     "id": "http://example.org/edge#Size|enum|3",
+     "label": "3",
+     "source": "oneOf",
+     "uri": "3"
+    }
+   ],
+   "id": "http://example.org/edge#Size",
+   "label": "Size",
+   "uri": "http://example.org/edge#Size"
+  },
+  {
+   "comment": "Has a comment",
+   "curie": "ex:Thing2",
+   "datatypes": [],
+   "enums": [],
+   "id": "http://example.org/edge#Thing2",
+   "label": "Thing two",
+   "uri": "http://example.org/edge#Thing2"
+  }
+ ],
+ "relations": [
+  {
+   "curie": "ex:linksTo",
+   "id": "http://example.org/edge#A|http://example.org/edge#linksTo|http://example.org/edge#B|domain_range",
+   "kind": "object",
+   "label": "linksTo",
+   "note": null,
+   "origin": "domain_range",
+   "source": "http://example.org/edge#A",
+   "target": "http://example.org/edge#B",
+   "uri": "http://example.org/edge#linksTo"
+  },
+  {
+   "curie": "ex:mixed",
+   "id": "http://example.org/edge#A|http://example.org/edge#mixed|http://example.org/edge#B|domain_range",
+   "kind": "object",
+   "label": "mixed",
+   "note": null,
+   "origin": "domain_range",
+   "source": "http://example.org/edge#A",
+   "target": "http://example.org/edge#B",
+   "uri": "http://example.org/edge#mixed"
+  },
+  {
+   "curie": "ex:mixed",
+   "id": "http://example.org/edge#A|http://example.org/edge#mixed|http://example.org/edge#C|domain_includes",
+   "kind": "object",
+   "label": "mixed",
+   "note": null,
+   "origin": "domain_includes",
+   "source": "http://example.org/edge#A",
+   "target": "http://example.org/edge#C",
+   "uri": "http://example.org/edge#mixed"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/edge#B|subClassOf|http://example.org/edge#A|asserted",
+   "kind": "subclass",
+   "label": "subClassOf",
+   "note": null,
+   "origin": "asserted",
+   "source": "http://example.org/edge#B",
+   "target": "http://example.org/edge#A",
+   "uri": null
+  },
+  {
+   "curie": "ex:linksTo",
+   "id": "http://example.org/edge#C|http://example.org/edge#linksTo|http://example.org/edge#Thing2|restriction",
+   "kind": "object",
+   "label": "linksTo",
+   "note": "min 2",
+   "origin": "restriction",
+   "source": "http://example.org/edge#C",
+   "target": "http://example.org/edge#Thing2",
+   "uri": "http://example.org/edge#linksTo"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/edge#C|subClassOf|http://example.org/edge#B|asserted",
+   "kind": "subclass",
+   "label": "subClassOf",
+   "note": null,
+   "origin": "asserted",
+   "source": "http://example.org/edge#C",
+   "target": "http://example.org/edge#B",
+   "uri": null
+  },
+  {
+   "curie": "ex:linksTo",
+   "id": "http://example.org/edge#D|http://example.org/edge#linksTo|http://example.org/edge#C|restriction",
+   "kind": "object",
+   "label": "linksTo",
+   "note": "all values from",
+   "origin": "restriction",
+   "source": "http://example.org/edge#D",
+   "target": "http://example.org/edge#C",
+   "uri": "http://example.org/edge#linksTo"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/edge#Loop1|subClassOf|http://example.org/edge#Loop2|asserted",
+   "kind": "subclass",
+   "label": "subClassOf",
+   "note": null,
+   "origin": "asserted",
+   "source": "http://example.org/edge#Loop1",
+   "target": "http://example.org/edge#Loop2",
+   "uri": null
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/edge#Loop2|subClassOf|http://example.org/edge#Loop1|asserted",
+   "kind": "subclass",
+   "label": "subClassOf",
+   "note": null,
+   "origin": "asserted",
+   "source": "http://example.org/edge#Loop2",
+   "target": "http://example.org/edge#Loop1",
+   "uri": null
+  },
+  {
+   "curie": "ex:linksTo",
+   "id": "http://example.org/edge#Thing2|http://example.org/edge#linksTo|http://example.org/edge#B|domain_range",
+   "kind": "object",
+   "label": "linksTo",
+   "note": null,
+   "origin": "domain_range",
+   "source": "http://example.org/edge#Thing2",
+   "target": "http://example.org/edge#B",
+   "uri": "http://example.org/edge#linksTo"
+  }
+ ],
+ "search": [
+  {
+   "curie": "3",
+   "detail": "value of Size",
+   "kind": "enumValue",
+   "label": "3",
+   "owner": "http://example.org/edge#Size",
+   "target": "http://example.org/edge#Size|enum|3"
+  },
+  {
+   "curie": "L",
+   "detail": "value of Size",
+   "kind": "enumValue",
+   "label": "L",
+   "owner": "http://example.org/edge#Size",
+   "target": "http://example.org/edge#Size|enum|L"
+  },
+  {
+   "curie": "M",
+   "detail": "value of Size",
+   "kind": "enumValue",
+   "label": "M",
+   "owner": "http://example.org/edge#Size",
+   "target": "http://example.org/edge#Size|enum|M"
+  },
+  {
+   "curie": "S",
+   "detail": "value of Size",
+   "kind": "enumValue",
+   "label": "S",
+   "owner": "http://example.org/edge#Size",
+   "target": "http://example.org/edge#Size|enum|S"
+  },
+  {
+   "curie": "ex:A",
+   "detail": "ex:A",
+   "kind": "class",
+   "label": "Alpha",
+   "target": "http://example.org/edge#A"
+  },
+  {
+   "curie": "ex:B",
+   "detail": "ex:B",
+   "kind": "class",
+   "label": "B",
+   "target": "http://example.org/edge#B"
+  },
+  {
+   "curie": "ex:C",
+   "detail": "ex:C",
+   "kind": "class",
+   "label": "C",
+   "target": "http://example.org/edge#C"
+  },
+  {
+   "curie": "ex:Colour",
+   "detail": "ex:Colour",
+   "kind": "class",
+   "label": "Colour",
+   "target": "http://example.org/edge#Colour"
+  },
+  {
+   "curie": "ex:D",
+   "detail": "ex:D",
+   "kind": "class",
+   "label": "D",
+   "target": "http://example.org/edge#D"
+  },
+  {
+   "curie": "ex:Green",
+   "detail": "value of Colour",
+   "kind": "enumValue",
+   "label": "green",
+   "owner": "http://example.org/edge#Colour",
+   "target": "http://example.org/edge#Colour|enum|http://example.org/edge#Green"
+  },
+  {
+   "curie": "ex:High",
+   "detail": "value of Level",
+   "kind": "enumValue",
+   "label": "High",
+   "owner": "http://example.org/edge#Level",
+   "target": "http://example.org/edge#Level|enum|http://example.org/edge#High"
+  },
+  {
+   "curie": "ex:Level",
+   "detail": "ex:Level",
+   "kind": "class",
+   "label": "Level",
+   "target": "http://example.org/edge#Level"
+  },
+  {
+   "curie": "ex:Loop1",
+   "detail": "ex:Loop1",
+   "kind": "class",
+   "label": "Loop1",
+   "target": "http://example.org/edge#Loop1"
+  },
+  {
+   "curie": "ex:Loop2",
+   "detail": "ex:Loop2",
+   "kind": "class",
+   "label": "Loop2",
+   "target": "http://example.org/edge#Loop2"
+  },
+  {
+   "curie": "ex:Low",
+   "detail": "value of Level",
+   "kind": "enumValue",
+   "label": "Low",
+   "owner": "http://example.org/edge#Level",
+   "target": "http://example.org/edge#Level|enum|http://example.org/edge#Low"
+  },
+  {
+   "curie": "ex:Mid",
+   "detail": "value of Level",
+   "kind": "enumValue",
+   "label": "Mid",
+   "owner": "http://example.org/edge#Level",
+   "target": "http://example.org/edge#Level|enum|http://example.org/edge#Mid"
+  },
+  {
+   "curie": "ex:Size",
+   "detail": "ex:Size",
+   "kind": "class",
+   "label": "Size",
+   "target": "http://example.org/edge#Size"
+  },
+  {
+   "curie": "ex:Thing2",
+   "detail": "Has a comment",
+   "kind": "class",
+   "label": "Thing two",
+   "target": "http://example.org/edge#Thing2"
+  },
+  {
+   "curie": "ex:code",
+   "detail": "D",
+   "kind": "datatypeProperty",
+   "label": "code",
+   "owner": "http://example.org/edge#D",
+   "target": "http://example.org/edge#D|dt|http://example.org/edge#code"
+  },
+  {
+   "curie": "ex:hue",
+   "detail": "No rdfs:domain or dcam:domainIncludes declared",
+   "kind": "datatypeProperty",
+   "label": "hue",
+   "target": null,
+   "unattached": true
+  },
+  {
+   "curie": "ex:linksTo",
+   "detail": "Alpha → B · Thing two → B · C → Thing two",
+   "edgeIds": [
+    "http://example.org/edge#A|http://example.org/edge#linksTo|http://example.org/edge#B|domain_range",
+    "http://example.org/edge#Thing2|http://example.org/edge#linksTo|http://example.org/edge#B|domain_range",
+    "http://example.org/edge#C|http://example.org/edge#linksTo|http://example.org/edge#Thing2|restriction",
+    "http://example.org/edge#D|http://example.org/edge#linksTo|http://example.org/edge#C|restriction"
+   ],
+   "kind": "objectProperty",
+   "label": "linksTo",
+   "target": "http://example.org/edge#linksTo"
+  },
+  {
+   "curie": "ex:mixed",
+   "detail": "Alpha → B · Alpha → C",
+   "edgeIds": [
+    "http://example.org/edge#A|http://example.org/edge#mixed|http://example.org/edge#B|domain_range",
+    "http://example.org/edge#A|http://example.org/edge#mixed|http://example.org/edge#C|domain_includes"
+   ],
+   "kind": "objectProperty",
+   "label": "mixed",
+   "target": "http://example.org/edge#mixed"
+  },
+  {
+   "curie": "ex:name",
+   "detail": "Alpha · xsd:string",
+   "kind": "datatypeProperty",
+   "label": "name",
+   "owner": "http://example.org/edge#A",
+   "target": "http://example.org/edge#A|dt|http://example.org/edge#name"
+  },
+  {
+   "curie": "ex:orphan",
+   "detail": "No domain/range (rdfs:domain/range or dcam:domainIncludes/rangeIncludes) pointing at known classes",
+   "kind": "objectProperty",
+   "label": "orphan",
+   "target": null,
+   "unattached": true
+  },
+  {
+   "curie": "ex:rating",
+   "detail": "B · xsd:integer",
+   "kind": "datatypeProperty",
+   "label": "rating",
+   "owner": "http://example.org/edge#B",
+   "target": "http://example.org/edge#B|dt|http://example.org/edge#rating"
+  },
+  {
+   "curie": "ex:red",
+   "detail": "value of Colour",
+   "kind": "enumValue",
+   "label": "red",
+   "owner": "http://example.org/edge#Colour",
+   "target": "http://example.org/edge#Colour|enum|http://example.org/edge#red"
+  },
+  {
+   "curie": "ex:size",
+   "detail": "Loop1",
+   "kind": "datatypeProperty",
+   "label": "size",
+   "owner": "http://example.org/edge#Loop1",
+   "target": "http://example.org/edge#Loop1|dt|http://example.org/edge#size"
+  },
+  {
+   "curie": "ex:weight",
+   "detail": "B · xsd:decimal",
+   "kind": "datatypeProperty",
+   "label": "weight",
+   "owner": "http://example.org/edge#B",
+   "target": "http://example.org/edge#B|dt|http://example.org/edge#weight"
+  }
+ ],
+ "stats": {
+  "classes": 10,
+  "datatypeProperties": 6,
+  "enumValues": 9,
+  "enumerations": 3,
+  "objectProperties": 3,
+  "objectRelations": 6,
+  "subclassRelations": 4,
+  "totalRelationships": 10
+ },
+ "title": "Edge cases",
+ "unattached": [
+  {
+   "comment": null,
+   "curie": "ex:orphan",
+   "kind": "object",
+   "label": "orphan",
+   "reason": "No domain/range (rdfs:domain/range or dcam:domainIncludes/rangeIncludes) pointing at known classes",
+   "uri": "http://example.org/edge#orphan"
+  },
+  {
+   "comment": null,
+   "curie": "ex:hue",
+   "kind": "datatype",
+   "label": "hue",
+   "reason": "No rdfs:domain or dcam:domainIncludes declared",
+   "uri": "http://example.org/edge#hue"
+  }
+ ],
+ "warnings": [
+  "2 properties could not be attached to a class (missing domain/range). They are still searchable."
+ ]
+}

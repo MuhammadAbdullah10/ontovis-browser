@@ -1,0 +1,42 @@
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix ex:   <http://example.org/edge#> .
+
+<http://example.org/edge> a owl:Ontology ; rdfs:label "Edge cases"@de , "Edge cases"@en .
+
+ex:Thing2 a owl:Class ; skos:prefLabel "Thing two"@en ; rdfs:comment "Has a comment"@fr .
+ex:A a owl:Class ; rdfs:label "Alpha"@en , "Alfa"@it .
+ex:B a owl:Class ; rdfs:subClassOf ex:A .
+ex:C a owl:Class ; rdfs:subClassOf ex:B , [ a owl:Restriction ;
+        owl:onProperty ex:linksTo ; owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
+        owl:onClass ex:Thing2 ] .
+ex:D a owl:Class ; owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( ex:A
+        [ a owl:Restriction ; owl:onProperty ex:linksTo ; owl:allValuesFrom ex:C ]
+        [ a owl:Restriction ; owl:onProperty ex:code ; owl:someValuesFrom xsd:string ] ) ] .
+ex:Loop1 a owl:Class ; rdfs:subClassOf ex:Loop2 .
+ex:Loop2 a owl:Class ; rdfs:subClassOf ex:Loop1 .
+
+ex:linksTo a owl:ObjectProperty ;
+    rdfs:domain [ owl:unionOf ( ex:A ex:Thing2 ) ] ;
+    rdfs:range ex:B .
+ex:mixed a owl:ObjectProperty ; rdfs:domain ex:A ; rdfs:range ex:B ; dcam:rangeIncludes ex:C .
+ex:orphan a owl:ObjectProperty .
+ex:code a owl:DatatypeProperty .
+ex:name a owl:DatatypeProperty ; rdfs:domain ex:A ; rdfs:range xsd:string .
+ex:size a rdf:Property ; rdfs:domain ex:Loop1 .
+ex:weight dcam:domainIncludes ex:B ; dcam:rangeIncludes xsd:decimal .
+ex:rating a owl:DatatypeProperty ; rdfs:domain ex:B ;
+    rdfs:range [ a rdfs:Datatype ; owl:onDatatype xsd:integer ] .
+ex:note a owl:AnnotationProperty ; rdfs:domain ex:A .
+
+ex:Level a owl:Class ; owl:oneOf ( ex:Low ex:Mid ex:High ) .
+ex:Low a owl:NamedIndividual , ex:Level ; rdfs:label "Low"@en .
+ex:Size a owl:Class ; owl:equivalentClass [ a owl:Class ; owl:oneOf ( "S" "M" "L"@en 3 ) ] .
+ex:Colour a owl:Class .
+ex:red a ex:Colour .
+ex:Green a ex:Colour ; rdfs:label "green"@en .
+ex:hue a owl:DatatypeProperty , ex:Colour .

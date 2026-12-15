@@ -1,0 +1,624 @@
+{
+ "classes": [
+  {
+   "comment": null,
+   "curie": "ex:Asset",
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": "ex:assetTag",
+     "id": "http://example.org/manufacturing#Asset|dt|http://example.org/manufacturing#assetTag",
+     "inheritedFrom": null,
+     "label": "assetTag",
+     "range": "xsd:string",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/manufacturing#assetTag"
+    },
+    {
+     "comment": null,
+     "curie": "ex:installedOn",
+     "id": "http://example.org/manufacturing#Asset|dt|http://example.org/manufacturing#installedOn",
+     "inheritedFrom": null,
+     "label": "installedOn",
+     "range": "xsd:date",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#date",
+     "uri": "http://example.org/manufacturing#installedOn"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/manufacturing#Asset",
+   "label": "Asset",
+   "uri": "http://example.org/manufacturing#Asset"
+  },
+  {
+   "comment": null,
+   "curie": "ex:Inspection",
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": "ex:downtime",
+     "id": "http://example.org/manufacturing#Inspection|dt|http://example.org/manufacturing#downtime",
+     "inheritedFrom": "http://example.org/manufacturing#MaintenanceEvent",
+     "label": "downtimeMinutes",
+     "range": "xsd:integer",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#integer",
+     "uri": "http://example.org/manufacturing#downtime"
+    },
+    {
+     "comment": null,
+     "curie": "ex:eventDate",
+     "id": "http://example.org/manufacturing#Inspection|dt|http://example.org/manufacturing#eventDate",
+     "inheritedFrom": "http://example.org/manufacturing#MaintenanceEvent",
+     "label": "eventDate",
+     "range": "xsd:dateTime",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "uri": "http://example.org/manufacturing#eventDate"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/manufacturing#Inspection",
+   "label": "Inspection",
+   "uri": "http://example.org/manufacturing#Inspection"
+  },
+  {
+   "comment": null,
+   "curie": "ex:Machine",
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": "ex:serial",
+     "id": "http://example.org/manufacturing#Machine|dt|http://example.org/manufacturing#serial",
+     "inheritedFrom": null,
+     "label": "serialNumber",
+     "range": "xsd:string",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/manufacturing#serial"
+    },
+    {
+     "comment": null,
+     "curie": "ex:assetTag",
+     "id": "http://example.org/manufacturing#Machine|dt|http://example.org/manufacturing#assetTag",
+     "inheritedFrom": "http://example.org/manufacturing#Asset",
+     "label": "assetTag",
+     "range": "xsd:string",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/manufacturing#assetTag"
+    },
+    {
+     "comment": null,
+     "curie": "ex:installedOn",
+     "id": "http://example.org/manufacturing#Machine|dt|http://example.org/manufacturing#installedOn",
+     "inheritedFrom": "http://example.org/manufacturing#Asset",
+     "label": "installedOn",
+     "range": "xsd:date",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#date",
+     "uri": "http://example.org/manufacturing#installedOn"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/manufacturing#Machine",
+   "label": "Machine",
+   "uri": "http://example.org/manufacturing#Machine"
+  },
+  {
+   "comment": null,
+   "curie": "ex:MaintenanceEvent",
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": "ex:downtime",
+     "id": "http://example.org/manufacturing#MaintenanceEvent|dt|http://example.org/manufacturing#downtime",
+     "inheritedFrom": null,
+     "label": "downtimeMinutes",
+     "range": "xsd:integer",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#integer",
+     "uri": "http://example.org/manufacturing#downtime"
+    },
+    {
+     "comment": null,
+     "curie": "ex:eventDate",
+     "id": "http://example.org/manufacturing#MaintenanceEvent|dt|http://example.org/manufacturing#eventDate",
+     "inheritedFrom": null,
+     "label": "eventDate",
+     "range": "xsd:dateTime",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "uri": "http://example.org/manufacturing#eventDate"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/manufacturing#MaintenanceEvent",
+   "label": "Maintenance Event",
+   "uri": "http://example.org/manufacturing#MaintenanceEvent"
+  },
+  {
+   "comment": null,
+   "curie": "ex:Part",
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": "ex:partNumber",
+     "id": "http://example.org/manufacturing#Part|dt|http://example.org/manufacturing#partNumber",
+     "inheritedFrom": null,
+     "label": "partNumber",
+     "range": "xsd:string",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/manufacturing#partNumber"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/manufacturing#Part",
+   "label": "Part",
+   "uri": "http://example.org/manufacturing#Part"
+  },
+  {
+   "comment": null,
+   "curie": "ex:Plant",
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": "ex:siteCode",
+     "id": "http://example.org/manufacturing#Plant|dt|http://example.org/manufacturing#siteCode",
+     "inheritedFrom": null,
+     "label": "siteCode",
+     "range": "xsd:string",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/manufacturing#siteCode"
+    },
+    {
+     "comment": null,
+     "curie": "ex:assetTag",
+     "id": "http://example.org/manufacturing#Plant|dt|http://example.org/manufacturing#assetTag",
+     "inheritedFrom": "http://example.org/manufacturing#Asset",
+     "label": "assetTag",
+     "range": "xsd:string",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/manufacturing#assetTag"
+    },
+    {
+     "comment": null,
+     "curie": "ex:installedOn",
+     "id": "http://example.org/manufacturing#Plant|dt|http://example.org/manufacturing#installedOn",
+     "inheritedFrom": "http://example.org/manufacturing#Asset",
+     "label": "installedOn",
+     "range": "xsd:date",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#date",
+     "uri": "http://example.org/manufacturing#installedOn"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/manufacturing#Plant",
+   "label": "Plant",
+   "uri": "http://example.org/manufacturing#Plant"
+  },
+  {
+   "comment": null,
+   "curie": "ex:ProductionLine",
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": "ex:throughput",
+     "id": "http://example.org/manufacturing#ProductionLine|dt|http://example.org/manufacturing#throughput",
+     "inheritedFrom": null,
+     "label": "throughput",
+     "range": "xsd:decimal",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#decimal",
+     "uri": "http://example.org/manufacturing#throughput"
+    },
+    {
+     "comment": null,
+     "curie": "ex:assetTag",
+     "id": "http://example.org/manufacturing#ProductionLine|dt|http://example.org/manufacturing#assetTag",
+     "inheritedFrom": "http://example.org/manufacturing#Asset",
+     "label": "assetTag",
+     "range": "xsd:string",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/manufacturing#assetTag"
+    },
+    {
+     "comment": null,
+     "curie": "ex:installedOn",
+     "id": "http://example.org/manufacturing#ProductionLine|dt|http://example.org/manufacturing#installedOn",
+     "inheritedFrom": "http://example.org/manufacturing#Asset",
+     "label": "installedOn",
+     "range": "xsd:date",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#date",
+     "uri": "http://example.org/manufacturing#installedOn"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/manufacturing#ProductionLine",
+   "label": "Production Line",
+   "uri": "http://example.org/manufacturing#ProductionLine"
+  },
+  {
+   "comment": null,
+   "curie": "ex:Repair",
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": "ex:downtime",
+     "id": "http://example.org/manufacturing#Repair|dt|http://example.org/manufacturing#downtime",
+     "inheritedFrom": "http://example.org/manufacturing#MaintenanceEvent",
+     "label": "downtimeMinutes",
+     "range": "xsd:integer",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#integer",
+     "uri": "http://example.org/manufacturing#downtime"
+    },
+    {
+     "comment": null,
+     "curie": "ex:eventDate",
+     "id": "http://example.org/manufacturing#Repair|dt|http://example.org/manufacturing#eventDate",
+     "inheritedFrom": "http://example.org/manufacturing#MaintenanceEvent",
+     "label": "eventDate",
+     "range": "xsd:dateTime",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "uri": "http://example.org/manufacturing#eventDate"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/manufacturing#Repair",
+   "label": "Repair",
+   "uri": "http://example.org/manufacturing#Repair"
+  },
+  {
+   "comment": null,
+   "curie": "ex:Supplier",
+   "datatypes": [],
+   "enums": [],
+   "id": "http://example.org/manufacturing#Supplier",
+   "label": "Supplier",
+   "uri": "http://example.org/manufacturing#Supplier"
+  },
+  {
+   "comment": null,
+   "curie": "ex:Technician",
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": "ex:certifiedFor",
+     "id": "http://example.org/manufacturing#Technician|dt|http://example.org/manufacturing#certifiedFor",
+     "inheritedFrom": null,
+     "label": "certification",
+     "range": "xsd:string",
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/manufacturing#certifiedFor"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/manufacturing#Technician",
+   "label": "Technician",
+   "uri": "http://example.org/manufacturing#Technician"
+  }
+ ],
+ "relations": [
+  {
+   "curie": null,
+   "id": "http://example.org/manufacturing#Inspection|subClassOf|http://example.org/manufacturing#MaintenanceEvent|asserted",
+   "kind": "subclass",
+   "label": "subClassOf",
+   "note": null,
+   "origin": "asserted",
+   "source": "http://example.org/manufacturing#Inspection",
+   "target": "http://example.org/manufacturing#MaintenanceEvent",
+   "uri": null
+  },
+  {
+   "curie": "ex:hasPart",
+   "id": "http://example.org/manufacturing#Machine|http://example.org/manufacturing#hasPart|http://example.org/manufacturing#Part|restriction",
+   "kind": "object",
+   "label": "hasPart",
+   "note": "some values from",
+   "origin": "restriction",
+   "source": "http://example.org/manufacturing#Machine",
+   "target": "http://example.org/manufacturing#Part",
+   "uri": "http://example.org/manufacturing#hasPart"
+  },
+  {
+   "curie": "ex:underwent",
+   "id": "http://example.org/manufacturing#Machine|http://example.org/manufacturing#underwent|http://example.org/manufacturing#MaintenanceEvent|restriction",
+   "kind": "object",
+   "label": "underwent",
+   "note": "all values from",
+   "origin": "restriction",
+   "source": "http://example.org/manufacturing#Machine",
+   "target": "http://example.org/manufacturing#MaintenanceEvent",
+   "uri": "http://example.org/manufacturing#underwent"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/manufacturing#Machine|subClassOf|http://example.org/manufacturing#Asset|asserted",
+   "kind": "subclass",
+   "label": "subClassOf",
+   "note": null,
+   "origin": "asserted",
+   "source": "http://example.org/manufacturing#Machine",
+   "target": "http://example.org/manufacturing#Asset",
+   "uri": null
+  },
+  {
+   "curie": "ex:carriedOutBy",
+   "id": "http://example.org/manufacturing#MaintenanceEvent|http://example.org/manufacturing#carriedOutBy|http://example.org/manufacturing#Technician|restriction",
+   "kind": "object",
+   "label": "carriedOutBy",
+   "note": "some values from",
+   "origin": "restriction",
+   "source": "http://example.org/manufacturing#MaintenanceEvent",
+   "target": "http://example.org/manufacturing#Technician",
+   "uri": "http://example.org/manufacturing#carriedOutBy"
+  },
+  {
+   "curie": "ex:suppliedBy",
+   "id": "http://example.org/manufacturing#Part|http://example.org/manufacturing#suppliedBy|http://example.org/manufacturing#Supplier|restriction",
+   "kind": "object",
+   "label": "suppliedBy",
+   "note": "some values from",
+   "origin": "restriction",
+   "source": "http://example.org/manufacturing#Part",
+   "target": "http://example.org/manufacturing#Supplier",
+   "uri": "http://example.org/manufacturing#suppliedBy"
+  },
+  {
+   "curie": "ex:contains",
+   "id": "http://example.org/manufacturing#Plant|http://example.org/manufacturing#contains|http://example.org/manufacturing#ProductionLine|restriction",
+   "kind": "object",
+   "label": "contains",
+   "note": "some values from",
+   "origin": "restriction",
+   "source": "http://example.org/manufacturing#Plant",
+   "target": "http://example.org/manufacturing#ProductionLine",
+   "uri": "http://example.org/manufacturing#contains"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/manufacturing#Plant|subClassOf|http://example.org/manufacturing#Asset|asserted",
+   "kind": "subclass",
+   "label": "subClassOf",
+   "note": null,
+   "origin": "asserted",
+   "source": "http://example.org/manufacturing#Plant",
+   "target": "http://example.org/manufacturing#Asset",
+   "uri": null
+  },
+  {
+   "curie": "ex:contains",
+   "id": "http://example.org/manufacturing#ProductionLine|http://example.org/manufacturing#contains|http://example.org/manufacturing#Machine|restriction",
+   "kind": "object",
+   "label": "contains",
+   "note": "min 1",
+   "origin": "restriction",
+   "source": "http://example.org/manufacturing#ProductionLine",
+   "target": "http://example.org/manufacturing#Machine",
+   "uri": "http://example.org/manufacturing#contains"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/manufacturing#ProductionLine|subClassOf|http://example.org/manufacturing#Asset|asserted",
+   "kind": "subclass",
+   "label": "subClassOf",
+   "note": null,
+   "origin": "asserted",
+   "source": "http://example.org/manufacturing#ProductionLine",
+   "target": "http://example.org/manufacturing#Asset",
+   "uri": null
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/manufacturing#Repair|subClassOf|http://example.org/manufacturing#MaintenanceEvent|asserted",
+   "kind": "subclass",
+   "label": "subClassOf",
+   "note": null,
+   "origin": "asserted",
+   "source": "http://example.org/manufacturing#Repair",
+   "target": "http://example.org/manufacturing#MaintenanceEvent",
+   "uri": null
+  }
+ ],
+ "search": [
+  {
+   "curie": "ex:Asset",
+   "detail": "ex:Asset",
+   "kind": "class",
+   "label": "Asset",
+   "target": "http://example.org/manufacturing#Asset"
+  },
+  {
+   "curie": "ex:Inspection",
+   "detail": "ex:Inspection",
+   "kind": "class",
+   "label": "Inspection",
+   "target": "http://example.org/manufacturing#Inspection"
+  },
+  {
+   "curie": "ex:Machine",
+   "detail": "ex:Machine",
+   "kind": "class",
+   "label": "Machine",
+   "target": "http://example.org/manufacturing#Machine"
+  },
+  {
+   "curie": "ex:MaintenanceEvent",
+   "detail": "ex:MaintenanceEvent",
+   "kind": "class",
+   "label": "Maintenance Event",
+   "target": "http://example.org/manufacturing#MaintenanceEvent"
+  },
+  {
+   "curie": "ex:Part",
+   "detail": "ex:Part",
+   "kind": "class",
+   "label": "Part",
+   "target": "http://example.org/manufacturing#Part"
+  },
+  {
+   "curie": "ex:Plant",
+   "detail": "ex:Plant",
+   "kind": "class",
+   "label": "Plant",
+   "target": "http://example.org/manufacturing#Plant"
+  },
+  {
+   "curie": "ex:ProductionLine",
+   "detail": "ex:ProductionLine",
+   "kind": "class",
+   "label": "Production Line",
+   "target": "http://example.org/manufacturing#ProductionLine"
+  },
+  {
+   "curie": "ex:Repair",
+   "detail": "ex:Repair",
+   "kind": "class",
+   "label": "Repair",
+   "target": "http://example.org/manufacturing#Repair"
+  },
+  {
+   "curie": "ex:Supplier",
+   "detail": "ex:Supplier",
+   "kind": "class",
+   "label": "Supplier",
+   "target": "http://example.org/manufacturing#Supplier"
+  },
+  {
+   "curie": "ex:Technician",
+   "detail": "ex:Technician",
+   "kind": "class",
+   "label": "Technician",
+   "target": "http://example.org/manufacturing#Technician"
+  },
+  {
+   "curie": "ex:assetTag",
+   "detail": "Asset · xsd:string",
+   "kind": "datatypeProperty",
+   "label": "assetTag",
+   "owner": "http://example.org/manufacturing#Asset",
+   "target": "http://example.org/manufacturing#Asset|dt|http://example.org/manufacturing#assetTag"
+  },
+  {
+   "curie": "ex:carriedOutBy",
+   "detail": "Maintenance Event → Technician",
+   "edgeIds": [
+    "http://example.org/manufacturing#MaintenanceEvent|http://example.org/manufacturing#carriedOutBy|http://example.org/manufacturing#Technician|restriction"
+   ],
+   "kind": "objectProperty",
+   "label": "carriedOutBy",
+   "target": "http://example.org/manufacturing#carriedOutBy"
+  },
+  {
+   "curie": "ex:certifiedFor",
+   "detail": "Technician · xsd:string",
+   "kind": "datatypeProperty",
+   "label": "certification",
+   "owner": "http://example.org/manufacturing#Technician",
+   "target": "http://example.org/manufacturing#Technician|dt|http://example.org/manufacturing#certifiedFor"
+  },
+  {
+   "curie": "ex:contains",
+   "detail": "Plant → Production Line · Production Line → Machine",
+   "edgeIds": [
+    "http://example.org/manufacturing#Plant|http://example.org/manufacturing#contains|http://example.org/manufacturing#ProductionLine|restriction",
+    "http://example.org/manufacturing#ProductionLine|http://example.org/manufacturing#contains|http://example.org/manufacturing#Machine|restriction"
+   ],
+   "kind": "objectProperty",
+   "label": "contains",
+   "target": "http://example.org/manufacturing#contains"
+  },
+  {
+   "curie": "ex:downtime",
+   "detail": "Maintenance Event · xsd:integer",
+   "kind": "datatypeProperty",
+   "label": "downtimeMinutes",
+   "owner": "http://example.org/manufacturing#MaintenanceEvent",
+   "target": "http://example.org/manufacturing#MaintenanceEvent|dt|http://example.org/manufacturing#downtime"
+  },
+  {
+   "curie": "ex:eventDate",
+   "detail": "Maintenance Event · xsd:dateTime",
+   "kind": "datatypeProperty",
+   "label": "eventDate",
+   "owner": "http://example.org/manufacturing#MaintenanceEvent",
+   "target": "http://example.org/manufacturing#MaintenanceEvent|dt|http://example.org/manufacturing#eventDate"
+  },
+  {
+   "curie": "ex:hasPart",
+   "detail": "Machine → Part",
+   "edgeIds": [
+    "http://example.org/manufacturing#Machine|http://example.org/manufacturing#hasPart|http://example.org/manufacturing#Part|restriction"
+   ],
+   "kind": "objectProperty",
+   "label": "hasPart",
+   "target": "http://example.org/manufacturing#hasPart"
+  },
+  {
+   "curie": "ex:installedOn",
+   "detail": "Asset · xsd:date",
+   "kind": "datatypeProperty",
+   "label": "installedOn",
+   "owner": "http://example.org/manufacturing#Asset",
+   "target": "http://example.org/manufacturing#Asset|dt|http://example.org/manufacturing#installedOn"
+  },
+  {
+   "curie": "ex:partNumber",
+   "detail": "Part · xsd:string",
+   "kind": "datatypeProperty",
+   "label": "partNumber",
+   "owner": "http://example.org/manufacturing#Part",
+   "target": "http://example.org/manufacturing#Part|dt|http://example.org/manufacturing#partNumber"
+  },
+  {
+   "curie": "ex:serial",
+   "detail": "Machine · xsd:string",
+   "kind": "datatypeProperty",
+   "label": "serialNumber",
+   "owner": "http://example.org/manufacturing#Machine",
+   "target": "http://example.org/manufacturing#Machine|dt|http://example.org/manufacturing#serial"
+  },
+  {
+   "curie": "ex:siteCode",
+   "detail": "Plant · xsd:string",
+   "kind": "datatypeProperty",
+   "label": "siteCode",
+   "owner": "http://example.org/manufacturing#Plant",
+   "target": "http://example.org/manufacturing#Plant|dt|http://example.org/manufacturing#siteCode"
+  },
+  {
+   "curie": "ex:suppliedBy",
+   "detail": "Part → Supplier",
+   "edgeIds": [
+    "http://example.org/manufacturing#Part|http://example.org/manufacturing#suppliedBy|http://example.org/manufacturing#Supplier|restriction"
+   ],
+   "kind": "objectProperty",
+   "label": "suppliedBy",
+   "target": "http://example.org/manufacturing#suppliedBy"
+  },
+  {
+   "curie": "ex:throughput",
+   "detail": "Production Line · xsd:decimal",
+   "kind": "datatypeProperty",
+   "label": "throughput",
+   "owner": "http://example.org/manufacturing#ProductionLine",
+   "target": "http://example.org/manufacturing#ProductionLine|dt|http://example.org/manufacturing#throughput"
+  },
+  {
+   "curie": "ex:underwent",
+   "detail": "Machine → Maintenance Event",
+   "edgeIds": [
+    "http://example.org/manufacturing#Machine|http://example.org/manufacturing#underwent|http://example.org/manufacturing#MaintenanceEvent|restriction"
+   ],
+   "kind": "objectProperty",
+   "label": "underwent",
+   "target": "http://example.org/manufacturing#underwent"
+  }
+ ],
+ "stats": {
+  "classes": 10,
+  "datatypeProperties": 9,
+  "enumValues": 0,
+  "enumerations": 0,
+  "objectProperties": 5,
+  "objectRelations": 6,
+  "subclassRelations": 5,
+  "totalRelationships": 11
+ },
+ "title": "Factory Maintenance Ontology",
+ "unattached": [],
+ "warnings": []
+}

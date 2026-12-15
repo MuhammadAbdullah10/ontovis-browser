@@ -1,0 +1,35 @@
+<!-- Start screen (src/launch.html). -->
+<div class="launch" id="launch" hidden>
+  <div class="launch-card">
+    <div class="brand launch-brand">
+      <span class="mark" aria-hidden="true"></span>
+      <div>
+        <h1>Ontology Visualiser</h1>
+        <p>Explore OWL and RDFS ontologies in your browser</p>
+      </div>
+    </div>
+
+    <label class="dropzone" id="dropzone" for="file-input">
+      <input type="file" id="file-input"
+             accept=".ttl,.turtle,.owl,.rdf,.xml,.nt,.n3,.trig,text/turtle,application/rdf+xml">
+      <span class="dz-art" aria-hidden="true"><span class="dz-box"></span><span class="dz-dia"></span></span>
+      <span class="dz-title" id="dz-title">Drop an ontology file here</span>
+      <span class="dz-sub">or <u>choose a file</u> &middot; Turtle, RDF/XML, N-Triples, N3, TriG</span>
+    </label>
+
+    <div class="launch-error" id="launch-error" role="alert" hidden></div>
+
+    <div class="launch-examples">
+      <span>Or try an example:</span>
+      <button class="btn" data-example="valuation">Company valuation</button>
+      <button class="btn" data-example="manufacturing">Manufacturing</button>
+      <button class="btn" data-example="research_catalogue_dcam">Research catalogue (DCAM)</button>
+    </div>
+
+    <p class="launch-note">
+      Nothing is uploaded. The file is read and drawn entirely on your computer,
+      and this page works offline.
+    </p>
+  </div>
+</div>
+<div class="drop-veil" id="drop-veil" hidden><div>Drop to open this ontology</div></div>

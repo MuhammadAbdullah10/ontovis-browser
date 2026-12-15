@@ -1,0 +1,926 @@
+{
+ "classes": [
+  {
+   "comment": "Where a publication is in its lifecycle.",
+   "curie": null,
+   "datatypes": [],
+   "enums": [
+    {
+     "comment": "Withdrawn after publication.",
+     "curie": null,
+     "id": "http://example.org/research-catalogue#PublicationStatus|enum|http://example.org/research-catalogue#Retracted",
+     "label": "Retracted",
+     "source": "individual",
+     "uri": "http://example.org/research-catalogue#Retracted"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#PublicationStatus|enum|http://example.org/research-catalogue#Draft",
+     "label": "Draft",
+     "source": "individual",
+     "uri": "http://example.org/research-catalogue#Draft"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#PublicationStatus|enum|http://example.org/research-catalogue#InReview",
+     "label": "In review",
+     "source": "individual",
+     "uri": "http://example.org/research-catalogue#InReview"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#PublicationStatus|enum|http://example.org/research-catalogue#Preprint",
+     "label": "Preprint",
+     "source": "individual",
+     "uri": "http://example.org/research-catalogue#Preprint"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#PublicationStatus|enum|http://example.org/research-catalogue#Published",
+     "label": "Published",
+     "source": "individual",
+     "uri": "http://example.org/research-catalogue#Published"
+    }
+   ],
+   "id": "http://example.org/research-catalogue#PublicationStatus",
+   "label": "Publication Status",
+   "uri": "http://example.org/research-catalogue#PublicationStatus"
+  },
+  {
+   "comment": null,
+   "curie": null,
+   "datatypes": [],
+   "enums": [],
+   "id": "http://example.org/research-catalogue#Licence",
+   "label": "Licence",
+   "uri": "http://example.org/research-catalogue#Licence"
+  },
+  {
+   "comment": null,
+   "curie": null,
+   "datatypes": [],
+   "enums": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#AccessLevel|enum|http://example.org/research-catalogue#Closed",
+     "label": "Closed",
+     "source": "oneOf",
+     "uri": "http://example.org/research-catalogue#Closed"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#AccessLevel|enum|http://example.org/research-catalogue#Embargoed",
+     "label": "Embargoed",
+     "source": "oneOf",
+     "uri": "http://example.org/research-catalogue#Embargoed"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#AccessLevel|enum|http://example.org/research-catalogue#Open",
+     "label": "Open",
+     "source": "oneOf",
+     "uri": "http://example.org/research-catalogue#Open"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#AccessLevel|enum|http://example.org/research-catalogue#Restricted",
+     "label": "Restricted",
+     "source": "oneOf",
+     "uri": "http://example.org/research-catalogue#Restricted"
+    }
+   ],
+   "id": "http://example.org/research-catalogue#AccessLevel",
+   "label": "Access Level",
+   "uri": "http://example.org/research-catalogue#AccessLevel"
+  },
+  {
+   "comment": null,
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#Agent|dt|http://example.org/research-catalogue#name",
+     "inheritedFrom": null,
+     "label": "name",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/research-catalogue#name"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/research-catalogue#Agent",
+   "label": "Agent",
+   "uri": "http://example.org/research-catalogue#Agent"
+  },
+  {
+   "comment": null,
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#Dataset|dt|http://example.org/research-catalogue#doi",
+     "inheritedFrom": null,
+     "label": "doi",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/research-catalogue#doi"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#Dataset|dt|http://example.org/research-catalogue#issued",
+     "inheritedFrom": "http://example.org/research-catalogue#Output",
+     "label": "issued",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#date",
+     "uri": "http://example.org/research-catalogue#issued"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#Dataset|dt|http://example.org/research-catalogue#title",
+     "inheritedFrom": "http://example.org/research-catalogue#Output",
+     "label": "title",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/research-catalogue#title"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/research-catalogue#Dataset",
+   "label": "Dataset",
+   "uri": "http://example.org/research-catalogue#Dataset"
+  },
+  {
+   "comment": null,
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#Grant|dt|http://example.org/research-catalogue#amount",
+     "inheritedFrom": null,
+     "label": "amount",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#decimal",
+     "uri": "http://example.org/research-catalogue#amount"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/research-catalogue#Grant",
+   "label": "Grant",
+   "uri": "http://example.org/research-catalogue#Grant"
+  },
+  {
+   "comment": null,
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#Organisation|dt|http://example.org/research-catalogue#name",
+     "inheritedFrom": "http://example.org/research-catalogue#Agent",
+     "label": "name",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/research-catalogue#name"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/research-catalogue#Organisation",
+   "label": "Organisation",
+   "uri": "http://example.org/research-catalogue#Organisation"
+  },
+  {
+   "comment": null,
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#Output|dt|http://example.org/research-catalogue#issued",
+     "inheritedFrom": null,
+     "label": "issued",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#date",
+     "uri": "http://example.org/research-catalogue#issued"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#Output|dt|http://example.org/research-catalogue#title",
+     "inheritedFrom": null,
+     "label": "title",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/research-catalogue#title"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/research-catalogue#Output",
+   "label": "Research Output",
+   "uri": "http://example.org/research-catalogue#Output"
+  },
+  {
+   "comment": null,
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#Person|dt|http://example.org/research-catalogue#name",
+     "inheritedFrom": "http://example.org/research-catalogue#Agent",
+     "label": "name",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/research-catalogue#name"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#Person|dt|http://example.org/research-catalogue#orcid",
+     "inheritedFrom": null,
+     "label": "orcid",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#anyURI",
+     "uri": "http://example.org/research-catalogue#orcid"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/research-catalogue#Person",
+   "label": "Person",
+   "uri": "http://example.org/research-catalogue#Person"
+  },
+  {
+   "comment": null,
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#Project|dt|http://example.org/research-catalogue#title",
+     "inheritedFrom": null,
+     "label": "title",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/research-catalogue#title"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/research-catalogue#Project",
+   "label": "Project",
+   "uri": "http://example.org/research-catalogue#Project"
+  },
+  {
+   "comment": null,
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#Publication|dt|http://example.org/research-catalogue#doi",
+     "inheritedFrom": null,
+     "label": "doi",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/research-catalogue#doi"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#Publication|dt|http://example.org/research-catalogue#issued",
+     "inheritedFrom": "http://example.org/research-catalogue#Output",
+     "label": "issued",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#date",
+     "uri": "http://example.org/research-catalogue#issued"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#Publication|dt|http://example.org/research-catalogue#title",
+     "inheritedFrom": "http://example.org/research-catalogue#Output",
+     "label": "title",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/research-catalogue#title"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/research-catalogue#Publication",
+   "label": "Publication",
+   "uri": "http://example.org/research-catalogue#Publication"
+  },
+  {
+   "comment": null,
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#Software|dt|http://example.org/research-catalogue#issued",
+     "inheritedFrom": "http://example.org/research-catalogue#Output",
+     "label": "issued",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#date",
+     "uri": "http://example.org/research-catalogue#issued"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#Software|dt|http://example.org/research-catalogue#title",
+     "inheritedFrom": "http://example.org/research-catalogue#Output",
+     "label": "title",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/research-catalogue#title"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/research-catalogue#Software|dt|http://example.org/research-catalogue#version",
+     "inheritedFrom": null,
+     "label": "version",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/research-catalogue#version"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/research-catalogue#Software",
+   "label": "Software",
+   "uri": "http://example.org/research-catalogue#Software"
+  }
+ ],
+ "relations": [
+  {
+   "curie": null,
+   "id": "http://example.org/research-catalogue#Dataset|http://example.org/research-catalogue#accessLevel|http://example.org/research-catalogue#AccessLevel|domain_includes",
+   "kind": "object",
+   "label": "accessLevel",
+   "note": null,
+   "origin": "domain_includes",
+   "source": "http://example.org/research-catalogue#Dataset",
+   "target": "http://example.org/research-catalogue#AccessLevel",
+   "uri": "http://example.org/research-catalogue#accessLevel"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/research-catalogue#Dataset|http://example.org/research-catalogue#licence|http://example.org/research-catalogue#Licence|domain_includes",
+   "kind": "object",
+   "label": "licence",
+   "note": null,
+   "origin": "domain_includes",
+   "source": "http://example.org/research-catalogue#Dataset",
+   "target": "http://example.org/research-catalogue#Licence",
+   "uri": "http://example.org/research-catalogue#licence"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/research-catalogue#Dataset|http://example.org/research-catalogue#producedBy|http://example.org/research-catalogue#Project|domain_includes",
+   "kind": "object",
+   "label": "producedBy",
+   "note": null,
+   "origin": "domain_includes",
+   "source": "http://example.org/research-catalogue#Dataset",
+   "target": "http://example.org/research-catalogue#Project",
+   "uri": "http://example.org/research-catalogue#producedBy"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/research-catalogue#Dataset|subClassOf|http://example.org/research-catalogue#Output|asserted",
+   "kind": "subclass",
+   "label": "subClassOf",
+   "note": null,
+   "origin": "asserted",
+   "source": "http://example.org/research-catalogue#Dataset",
+   "target": "http://example.org/research-catalogue#Output",
+   "uri": null
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/research-catalogue#Grant|http://example.org/research-catalogue#awardedBy|http://example.org/research-catalogue#Organisation|domain_includes",
+   "kind": "object",
+   "label": "awardedBy",
+   "note": null,
+   "origin": "domain_includes",
+   "source": "http://example.org/research-catalogue#Grant",
+   "target": "http://example.org/research-catalogue#Organisation",
+   "uri": "http://example.org/research-catalogue#awardedBy"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/research-catalogue#Organisation|subClassOf|http://example.org/research-catalogue#Agent|asserted",
+   "kind": "subclass",
+   "label": "subClassOf",
+   "note": null,
+   "origin": "asserted",
+   "source": "http://example.org/research-catalogue#Organisation",
+   "target": "http://example.org/research-catalogue#Agent",
+   "uri": null
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/research-catalogue#Output|http://example.org/research-catalogue#creator|http://example.org/research-catalogue#Organisation|domain_includes",
+   "kind": "object",
+   "label": "creator",
+   "note": null,
+   "origin": "domain_includes",
+   "source": "http://example.org/research-catalogue#Output",
+   "target": "http://example.org/research-catalogue#Organisation",
+   "uri": "http://example.org/research-catalogue#creator"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/research-catalogue#Output|http://example.org/research-catalogue#creator|http://example.org/research-catalogue#Person|domain_includes",
+   "kind": "object",
+   "label": "creator",
+   "note": null,
+   "origin": "domain_includes",
+   "source": "http://example.org/research-catalogue#Output",
+   "target": "http://example.org/research-catalogue#Person",
+   "uri": "http://example.org/research-catalogue#creator"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/research-catalogue#Person|http://example.org/research-catalogue#memberOf|http://example.org/research-catalogue#Organisation|domain_includes",
+   "kind": "object",
+   "label": "memberOf",
+   "note": null,
+   "origin": "domain_includes",
+   "source": "http://example.org/research-catalogue#Person",
+   "target": "http://example.org/research-catalogue#Organisation",
+   "uri": "http://example.org/research-catalogue#memberOf"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/research-catalogue#Person|http://example.org/research-catalogue#memberOf|http://example.org/research-catalogue#Project|domain_includes",
+   "kind": "object",
+   "label": "memberOf",
+   "note": null,
+   "origin": "domain_includes",
+   "source": "http://example.org/research-catalogue#Person",
+   "target": "http://example.org/research-catalogue#Project",
+   "uri": "http://example.org/research-catalogue#memberOf"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/research-catalogue#Person|subClassOf|http://example.org/research-catalogue#Agent|asserted",
+   "kind": "subclass",
+   "label": "subClassOf",
+   "note": null,
+   "origin": "asserted",
+   "source": "http://example.org/research-catalogue#Person",
+   "target": "http://example.org/research-catalogue#Agent",
+   "uri": null
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/research-catalogue#Project|http://example.org/research-catalogue#fundedBy|http://example.org/research-catalogue#Grant|domain_includes",
+   "kind": "object",
+   "label": "fundedBy",
+   "note": null,
+   "origin": "domain_includes",
+   "source": "http://example.org/research-catalogue#Project",
+   "target": "http://example.org/research-catalogue#Grant",
+   "uri": "http://example.org/research-catalogue#fundedBy"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/research-catalogue#Publication|http://example.org/research-catalogue#cites|http://example.org/research-catalogue#Output|domain_includes",
+   "kind": "object",
+   "label": "cites",
+   "note": null,
+   "origin": "domain_includes",
+   "source": "http://example.org/research-catalogue#Publication",
+   "target": "http://example.org/research-catalogue#Output",
+   "uri": "http://example.org/research-catalogue#cites"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/research-catalogue#Publication|http://example.org/research-catalogue#producedBy|http://example.org/research-catalogue#Project|domain_includes",
+   "kind": "object",
+   "label": "producedBy",
+   "note": null,
+   "origin": "domain_includes",
+   "source": "http://example.org/research-catalogue#Publication",
+   "target": "http://example.org/research-catalogue#Project",
+   "uri": "http://example.org/research-catalogue#producedBy"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/research-catalogue#Publication|http://example.org/research-catalogue#status|http://example.org/research-catalogue#PublicationStatus|domain_includes",
+   "kind": "object",
+   "label": "status",
+   "note": null,
+   "origin": "domain_includes",
+   "source": "http://example.org/research-catalogue#Publication",
+   "target": "http://example.org/research-catalogue#PublicationStatus",
+   "uri": "http://example.org/research-catalogue#status"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/research-catalogue#Publication|subClassOf|http://example.org/research-catalogue#Output|asserted",
+   "kind": "subclass",
+   "label": "subClassOf",
+   "note": null,
+   "origin": "asserted",
+   "source": "http://example.org/research-catalogue#Publication",
+   "target": "http://example.org/research-catalogue#Output",
+   "uri": null
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/research-catalogue#Software|http://example.org/research-catalogue#accessLevel|http://example.org/research-catalogue#AccessLevel|domain_includes",
+   "kind": "object",
+   "label": "accessLevel",
+   "note": null,
+   "origin": "domain_includes",
+   "source": "http://example.org/research-catalogue#Software",
+   "target": "http://example.org/research-catalogue#AccessLevel",
+   "uri": "http://example.org/research-catalogue#accessLevel"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/research-catalogue#Software|http://example.org/research-catalogue#licence|http://example.org/research-catalogue#Licence|domain_includes",
+   "kind": "object",
+   "label": "licence",
+   "note": null,
+   "origin": "domain_includes",
+   "source": "http://example.org/research-catalogue#Software",
+   "target": "http://example.org/research-catalogue#Licence",
+   "uri": "http://example.org/research-catalogue#licence"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/research-catalogue#Software|http://example.org/research-catalogue#producedBy|http://example.org/research-catalogue#Project|domain_includes",
+   "kind": "object",
+   "label": "producedBy",
+   "note": null,
+   "origin": "domain_includes",
+   "source": "http://example.org/research-catalogue#Software",
+   "target": "http://example.org/research-catalogue#Project",
+   "uri": "http://example.org/research-catalogue#producedBy"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/research-catalogue#Software|subClassOf|http://example.org/research-catalogue#Output|asserted",
+   "kind": "subclass",
+   "label": "subClassOf",
+   "note": null,
+   "origin": "asserted",
+   "source": "http://example.org/research-catalogue#Software",
+   "target": "http://example.org/research-catalogue#Output",
+   "uri": null
+  }
+ ],
+ "search": [
+  {
+   "curie": null,
+   "detail": "Agent · xsd:string",
+   "kind": "datatypeProperty",
+   "label": "name",
+   "owner": "http://example.org/research-catalogue#Agent",
+   "target": "http://example.org/research-catalogue#Agent|dt|http://example.org/research-catalogue#name"
+  },
+  {
+   "curie": null,
+   "detail": "Dataset · xsd:string",
+   "kind": "datatypeProperty",
+   "label": "doi",
+   "owner": "http://example.org/research-catalogue#Dataset",
+   "target": "http://example.org/research-catalogue#Dataset|dt|http://example.org/research-catalogue#doi"
+  },
+  {
+   "curie": null,
+   "detail": "Dataset → Access Level · Software → Access Level",
+   "edgeIds": [
+    "http://example.org/research-catalogue#Dataset|http://example.org/research-catalogue#accessLevel|http://example.org/research-catalogue#AccessLevel|domain_includes",
+    "http://example.org/research-catalogue#Software|http://example.org/research-catalogue#accessLevel|http://example.org/research-catalogue#AccessLevel|domain_includes"
+   ],
+   "kind": "objectProperty",
+   "label": "accessLevel",
+   "target": "http://example.org/research-catalogue#accessLevel"
+  },
+  {
+   "curie": null,
+   "detail": "Dataset → Licence · Software → Licence",
+   "edgeIds": [
+    "http://example.org/research-catalogue#Dataset|http://example.org/research-catalogue#licence|http://example.org/research-catalogue#Licence|domain_includes",
+    "http://example.org/research-catalogue#Software|http://example.org/research-catalogue#licence|http://example.org/research-catalogue#Licence|domain_includes"
+   ],
+   "kind": "objectProperty",
+   "label": "licence",
+   "target": "http://example.org/research-catalogue#licence"
+  },
+  {
+   "curie": null,
+   "detail": "Grant · xsd:decimal",
+   "kind": "datatypeProperty",
+   "label": "amount",
+   "owner": "http://example.org/research-catalogue#Grant",
+   "target": "http://example.org/research-catalogue#Grant|dt|http://example.org/research-catalogue#amount"
+  },
+  {
+   "curie": null,
+   "detail": "Grant → Organisation",
+   "edgeIds": [
+    "http://example.org/research-catalogue#Grant|http://example.org/research-catalogue#awardedBy|http://example.org/research-catalogue#Organisation|domain_includes"
+   ],
+   "kind": "objectProperty",
+   "label": "awardedBy",
+   "target": "http://example.org/research-catalogue#awardedBy"
+  },
+  {
+   "curie": null,
+   "detail": "Person · xsd:anyURI",
+   "kind": "datatypeProperty",
+   "label": "orcid",
+   "owner": "http://example.org/research-catalogue#Person",
+   "target": "http://example.org/research-catalogue#Person|dt|http://example.org/research-catalogue#orcid"
+  },
+  {
+   "curie": null,
+   "detail": "Person → Organisation · Person → Project",
+   "edgeIds": [
+    "http://example.org/research-catalogue#Person|http://example.org/research-catalogue#memberOf|http://example.org/research-catalogue#Organisation|domain_includes",
+    "http://example.org/research-catalogue#Person|http://example.org/research-catalogue#memberOf|http://example.org/research-catalogue#Project|domain_includes"
+   ],
+   "kind": "objectProperty",
+   "label": "memberOf",
+   "target": "http://example.org/research-catalogue#memberOf"
+  },
+  {
+   "curie": null,
+   "detail": "Project · xsd:string",
+   "kind": "datatypeProperty",
+   "label": "title",
+   "owner": "http://example.org/research-catalogue#Project",
+   "target": "http://example.org/research-catalogue#Project|dt|http://example.org/research-catalogue#title"
+  },
+  {
+   "curie": null,
+   "detail": "Project → Grant",
+   "edgeIds": [
+    "http://example.org/research-catalogue#Project|http://example.org/research-catalogue#fundedBy|http://example.org/research-catalogue#Grant|domain_includes"
+   ],
+   "kind": "objectProperty",
+   "label": "fundedBy",
+   "target": "http://example.org/research-catalogue#fundedBy"
+  },
+  {
+   "curie": null,
+   "detail": "Publication · xsd:string",
+   "kind": "datatypeProperty",
+   "label": "doi",
+   "owner": "http://example.org/research-catalogue#Publication",
+   "target": "http://example.org/research-catalogue#Publication|dt|http://example.org/research-catalogue#doi"
+  },
+  {
+   "curie": null,
+   "detail": "Publication → Publication Status",
+   "edgeIds": [
+    "http://example.org/research-catalogue#Publication|http://example.org/research-catalogue#status|http://example.org/research-catalogue#PublicationStatus|domain_includes"
+   ],
+   "kind": "objectProperty",
+   "label": "status",
+   "target": "http://example.org/research-catalogue#status"
+  },
+  {
+   "curie": null,
+   "detail": "Publication → Research Output",
+   "edgeIds": [
+    "http://example.org/research-catalogue#Publication|http://example.org/research-catalogue#cites|http://example.org/research-catalogue#Output|domain_includes"
+   ],
+   "kind": "objectProperty",
+   "label": "cites",
+   "target": "http://example.org/research-catalogue#cites"
+  },
+  {
+   "curie": null,
+   "detail": "Research Output · xsd:date",
+   "kind": "datatypeProperty",
+   "label": "issued",
+   "owner": "http://example.org/research-catalogue#Output",
+   "target": "http://example.org/research-catalogue#Output|dt|http://example.org/research-catalogue#issued"
+  },
+  {
+   "curie": null,
+   "detail": "Research Output · xsd:string",
+   "kind": "datatypeProperty",
+   "label": "title",
+   "owner": "http://example.org/research-catalogue#Output",
+   "target": "http://example.org/research-catalogue#Output|dt|http://example.org/research-catalogue#title"
+  },
+  {
+   "curie": null,
+   "detail": "Research Output → Person · Research Output → Organisation",
+   "edgeIds": [
+    "http://example.org/research-catalogue#Output|http://example.org/research-catalogue#creator|http://example.org/research-catalogue#Person|domain_includes",
+    "http://example.org/research-catalogue#Output|http://example.org/research-catalogue#creator|http://example.org/research-catalogue#Organisation|domain_includes"
+   ],
+   "kind": "objectProperty",
+   "label": "creator",
+   "target": "http://example.org/research-catalogue#creator"
+  },
+  {
+   "curie": null,
+   "detail": "Software · xsd:string",
+   "kind": "datatypeProperty",
+   "label": "version",
+   "owner": "http://example.org/research-catalogue#Software",
+   "target": "http://example.org/research-catalogue#Software|dt|http://example.org/research-catalogue#version"
+  },
+  {
+   "curie": null,
+   "detail": "Software → Project · Publication → Project · Dataset → Project",
+   "edgeIds": [
+    "http://example.org/research-catalogue#Software|http://example.org/research-catalogue#producedBy|http://example.org/research-catalogue#Project|domain_includes",
+    "http://example.org/research-catalogue#Publication|http://example.org/research-catalogue#producedBy|http://example.org/research-catalogue#Project|domain_includes",
+    "http://example.org/research-catalogue#Dataset|http://example.org/research-catalogue#producedBy|http://example.org/research-catalogue#Project|domain_includes"
+   ],
+   "kind": "objectProperty",
+   "label": "producedBy",
+   "target": "http://example.org/research-catalogue#producedBy"
+  },
+  {
+   "curie": null,
+   "detail": "Where a publication is in its lifecycle.",
+   "kind": "class",
+   "label": "Publication Status",
+   "target": "http://example.org/research-catalogue#PublicationStatus"
+  },
+  {
+   "curie": null,
+   "detail": "http://example.org/research-catalogue#AccessLevel",
+   "kind": "class",
+   "label": "Access Level",
+   "target": "http://example.org/research-catalogue#AccessLevel"
+  },
+  {
+   "curie": null,
+   "detail": "http://example.org/research-catalogue#Agent",
+   "kind": "class",
+   "label": "Agent",
+   "target": "http://example.org/research-catalogue#Agent"
+  },
+  {
+   "curie": null,
+   "detail": "http://example.org/research-catalogue#Dataset",
+   "kind": "class",
+   "label": "Dataset",
+   "target": "http://example.org/research-catalogue#Dataset"
+  },
+  {
+   "curie": null,
+   "detail": "http://example.org/research-catalogue#Grant",
+   "kind": "class",
+   "label": "Grant",
+   "target": "http://example.org/research-catalogue#Grant"
+  },
+  {
+   "curie": null,
+   "detail": "http://example.org/research-catalogue#Licence",
+   "kind": "class",
+   "label": "Licence",
+   "target": "http://example.org/research-catalogue#Licence"
+  },
+  {
+   "curie": null,
+   "detail": "http://example.org/research-catalogue#Organisation",
+   "kind": "class",
+   "label": "Organisation",
+   "target": "http://example.org/research-catalogue#Organisation"
+  },
+  {
+   "curie": null,
+   "detail": "http://example.org/research-catalogue#Output",
+   "kind": "class",
+   "label": "Research Output",
+   "target": "http://example.org/research-catalogue#Output"
+  },
+  {
+   "curie": null,
+   "detail": "http://example.org/research-catalogue#Person",
+   "kind": "class",
+   "label": "Person",
+   "target": "http://example.org/research-catalogue#Person"
+  },
+  {
+   "curie": null,
+   "detail": "http://example.org/research-catalogue#Project",
+   "kind": "class",
+   "label": "Project",
+   "target": "http://example.org/research-catalogue#Project"
+  },
+  {
+   "curie": null,
+   "detail": "http://example.org/research-catalogue#Publication",
+   "kind": "class",
+   "label": "Publication",
+   "target": "http://example.org/research-catalogue#Publication"
+  },
+  {
+   "curie": null,
+   "detail": "http://example.org/research-catalogue#Software",
+   "kind": "class",
+   "label": "Software",
+   "target": "http://example.org/research-catalogue#Software"
+  },
+  {
+   "curie": null,
+   "detail": "value of Access Level",
+   "kind": "enumValue",
+   "label": "Closed",
+   "owner": "http://example.org/research-catalogue#AccessLevel",
+   "target": "http://example.org/research-catalogue#AccessLevel|enum|http://example.org/research-catalogue#Closed"
+  },
+  {
+   "curie": null,
+   "detail": "value of Access Level",
+   "kind": "enumValue",
+   "label": "Embargoed",
+   "owner": "http://example.org/research-catalogue#AccessLevel",
+   "target": "http://example.org/research-catalogue#AccessLevel|enum|http://example.org/research-catalogue#Embargoed"
+  },
+  {
+   "curie": null,
+   "detail": "value of Access Level",
+   "kind": "enumValue",
+   "label": "Open",
+   "owner": "http://example.org/research-catalogue#AccessLevel",
+   "target": "http://example.org/research-catalogue#AccessLevel|enum|http://example.org/research-catalogue#Open"
+  },
+  {
+   "curie": null,
+   "detail": "value of Access Level",
+   "kind": "enumValue",
+   "label": "Restricted",
+   "owner": "http://example.org/research-catalogue#AccessLevel",
+   "target": "http://example.org/research-catalogue#AccessLevel|enum|http://example.org/research-catalogue#Restricted"
+  },
+  {
+   "curie": null,
+   "detail": "value of Publication Status",
+   "kind": "enumValue",
+   "label": "Draft",
+   "owner": "http://example.org/research-catalogue#PublicationStatus",
+   "target": "http://example.org/research-catalogue#PublicationStatus|enum|http://example.org/research-catalogue#Draft"
+  },
+  {
+   "curie": null,
+   "detail": "value of Publication Status",
+   "kind": "enumValue",
+   "label": "In review",
+   "owner": "http://example.org/research-catalogue#PublicationStatus",
+   "target": "http://example.org/research-catalogue#PublicationStatus|enum|http://example.org/research-catalogue#InReview"
+  },
+  {
+   "curie": null,
+   "detail": "value of Publication Status",
+   "kind": "enumValue",
+   "label": "Preprint",
+   "owner": "http://example.org/research-catalogue#PublicationStatus",
+   "target": "http://example.org/research-catalogue#PublicationStatus|enum|http://example.org/research-catalogue#Preprint"
+  },
+  {
+   "curie": null,
+   "detail": "value of Publication Status",
+   "kind": "enumValue",
+   "label": "Published",
+   "owner": "http://example.org/research-catalogue#PublicationStatus",
+   "target": "http://example.org/research-catalogue#PublicationStatus|enum|http://example.org/research-catalogue#Published"
+  },
+  {
+   "curie": null,
+   "detail": "value of Publication Status",
+   "kind": "enumValue",
+   "label": "Retracted",
+   "owner": "http://example.org/research-catalogue#PublicationStatus",
+   "target": "http://example.org/research-catalogue#PublicationStatus|enum|http://example.org/research-catalogue#Retracted"
+  }
+ ],
+ "stats": {
+  "classes": 12,
+  "datatypeProperties": 7,
+  "enumValues": 9,
+  "enumerations": 2,
+  "objectProperties": 9,
+  "objectRelations": 15,
+  "subclassRelations": 5,
+  "totalRelationships": 20
+ },
+ "title": "Research Catalogue (DCAM style)",
+ "unattached": [],
+ "warnings": []
+}

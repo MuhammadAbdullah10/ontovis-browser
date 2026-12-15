@@ -1,0 +1,184 @@
+<http://example.org/valuation#organisationName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Organisation> .
+<http://example.org/valuation#equityValue> <http://www.w3.org/2000/01/rdf-schema#label> "equityValue" .
+<http://example.org/valuation#SecurityClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/valuation#issuedBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/valuation#Company> .
+<http://example.org/valuation#valuationDate> <http://www.w3.org/2000/01/rdf-schema#label> "valuationDate" .
+<http://example.org/valuation#GPC> <http://www.w3.org/2000/01/rdf-schema#label> "Guideline Public Company" .
+<http://example.org/valuation#issuesSecurity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/valuation#Report> <http://www.w3.org/2000/01/rdf-schema#comment> "The deliverable document produced for a valuation or a round." .
+<http://example.org/valuation#Valuation> <http://www.w3.org/2000/01/rdf-schema#comment> "A dated opinion of value for a company or a security class." .
+<http://example.org/valuation#sector> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://example.org/valuation#Company> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/valuation#Valuation> <http://www.w3.org/2000/01/rdf-schema#label> "Valuation" .
+<http://example.org/valuation#publishedOn> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Report> .
+_:na37e76fe59774fc990030fae06c31358b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/valuation#performedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/valuation#jurisdiction> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Organisation> .
+<http://example.org/valuation#revenue> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Company> .
+<http://example.org/valuation#legacyCode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#foundedDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+_:na37e76fe59774fc990030fae06c31358b1 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://example.org/valuation#FundingRound> .
+<http://example.org/valuation#documentedIn> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/valuation#Report> .
+<http://example.org/valuation#seniority> <http://www.w3.org/2000/01/rdf-schema#label> "seniority" .
+_:na37e76fe59774fc990030fae06c31358b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://example.org/valuation#FundingRound> .
+<http://example.org/valuation#methodWeighting> <http://www.w3.org/2000/01/rdf-schema#label> "weighting" .
+<http://example.org/valuation#raisedThrough> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/valuation#publishedOn> <http://www.w3.org/2000/01/rdf-schema#label> "publishedOn" .
+<http://example.org/valuation#foundedDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/valuation#hasValuation> <http://www.w3.org/2000/01/rdf-schema#comment> "Links a company to a valuation performed on it." .
+<http://example.org/valuation#ValuationMethod> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/valuation#organisationName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#amountRaised> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#FundingRound> .
+<http://example.org/valuation#reportTitle> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Report> .
+<http://example.org/valuation#methodWeighting> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#ValuationMethod> .
+<http://example.org/valuation#calibratedTo> <http://www.w3.org/2000/01/rdf-schema#label> "calibratedTo" .
+<http://example.org/valuation#Organisation> <http://www.w3.org/2000/01/rdf-schema#label> "Organisation" .
+<http://example.org/valuation#internalNote> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#GPC> <http://www.w3.org/2004/02/skos/core#prefLabel> "GPC" .
+<http://example.org/valuation#companyId> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Company> .
+<http://example.org/valuation#Analyst> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/valuation#revenue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#FundingRound> <http://www.w3.org/2000/01/rdf-schema#label> "Funding Round" .
+<http://example.org/valuation#SecurityClass> <http://www.w3.org/2000/01/rdf-schema#comment> "A class of shares or instruments, e.g. Series B Preferred." .
+<http://example.org/valuation#performedBy> <http://www.w3.org/2000/01/rdf-schema#label> "performedBy" .
+<http://example.org/valuation#organisationName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://example.org/valuation#usesMethod> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/valuation#ValuationMethod> .
+<http://example.org/valuation#internalNote> <http://www.w3.org/2000/01/rdf-schema#label> "internalNote" .
+<http://example.org/valuation#enterpriseValue> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<http://example.org/valuation#jurisdiction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#Investor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/valuation#analystEmail> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://example.org/valuation#Report> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/valuation#DCF> <http://www.w3.org/2000/01/rdf-schema#label> "Discounted Cash Flow" .
+<http://example.org/valuation#Company> <http://www.w3.org/2000/01/rdf-schema#comment> "A privately held operating company that can be valued." .
+<http://example.org/valuation#Organisation> <http://www.w3.org/2000/01/rdf-schema#comment> "Any legally constituted body." .
+<http://example.org/valuation#enterpriseValue> <http://www.w3.org/2000/01/rdf-schema#label> "enterpriseValue" .
+<http://example.org/valuation#SecurityClass> <http://www.w3.org/2000/01/rdf-schema#label> "Security Class" .
+<http://example.org/valuation#issuedBy> <http://www.w3.org/2000/01/rdf-schema#label> "issuedBy" .
+<http://example.org/valuation#multipleType> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#GPC> .
+<http://example.org/valuation#Investor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://example.org/valuation#Organisation> .
+_:na37e76fe59774fc990030fae06c31358b1 <http://www.w3.org/2002/07/owl#onProperty> <http://example.org/valuation#calibratedTo> .
+<http://example.org/valuation#companyId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#raisedThrough> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Company> .
+<http://example.org/valuation#volatility> <http://www.w3.org/2000/01/rdf-schema#label> "volatility" .
+<http://example.org/valuation#roundDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#FundingRound> .
+<http://example.org/valuation#liquidationPreference> <http://www.w3.org/2000/01/rdf-schema#label> "liquidationPreference" .
+<http://example.org/valuation#participatesIn> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/valuation#FundingRound> .
+<http://example.org/valuation#equityValue> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Valuation> .
+<http://example.org/valuation#usesMethod> <http://www.w3.org/2000/01/rdf-schema#label> "usesMethod" .
+<http://example.org/valuation#documentedIn> <http://www.w3.org/2000/01/rdf-schema#domain> _:na37e76fe59774fc990030fae06c31358b2 .
+<http://example.org/valuation#equityValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#FundingRound> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/valuation#methodWeighting> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<http://example.org/valuation#internalNote> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Valuation> .
+<http://example.org/valuation#Investor> <http://www.w3.org/2000/01/rdf-schema#comment> "A fund or individual holding securities in a company." .
+<http://example.org/valuation#amountRaised> <http://www.w3.org/2000/01/rdf-schema#label> "amountRaised" .
+<http://example.org/valuation#valuesSecurity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/valuation#methodWeighting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#publishedOn> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.org/valuation#raisedThrough> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/valuation#FundingRound> .
+<http://example.org/valuation#Organisation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/valuation#reportTitle> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+_:na37e76fe59774fc990030fae06c31358b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://example.org/valuation#DCF> <http://www.w3.org/2004/02/skos/core#prefLabel> "DCF" .
+_:na37e76fe59774fc990030fae06c31358b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://example.org/valuation#Valuation> .
+<http://example.org/valuation#companyId> <http://www.w3.org/2000/01/rdf-schema#label> "id" .
+<http://example.org/valuation#liquidationPreference> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#SecurityClass> .
+<http://example.org/valuation#Analyst> <http://www.w3.org/2000/01/rdf-schema#label> "Analyst" .
+<http://example.org/valuation#volatility> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Backsolve> .
+<http://example.org/valuation#legacyCode> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://example.org/valuation#liquidationPreference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#multipleType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#DCF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://example.org/valuation#ValuationMethod> .
+_:na37e76fe59774fc990030fae06c31358b2 <http://www.w3.org/2002/07/owl#unionOf> _:na37e76fe59774fc990030fae06c31358b3 .
+<http://example.org/valuation#sector> <http://www.w3.org/2000/01/rdf-schema#label> "sector" .
+<http://example.org/valuation#participatesIn> <http://www.w3.org/2000/01/rdf-schema#label> "participatesIn" .
+<http://example.org/valuation#currency> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Company> .
+<http://example.org/valuation#discountRate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<http://example.org/valuation#liquidationPreference> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<http://example.org/valuation#Report> <http://www.w3.org/2000/01/rdf-schema#label> "Report" .
+<http://example.org/valuation#FundingRound> <http://www.w3.org/2000/01/rdf-schema#comment> "A financing event in which securities are issued." .
+<http://example.org/valuation#issuesSecurity> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#FundingRound> .
+<http://example.org/valuation#valuesSecurity> <http://www.w3.org/2000/01/rdf-schema#label> "valuesSecurity" .
+<http://example.org/valuation#organisationName> <http://www.w3.org/2000/01/rdf-schema#label> "name" .
+<http://example.org/valuation#seniority> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.org/valuation#calibratedTo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/valuation#Company> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://example.org/valuation#Organisation> .
+<http://example.org/valuation#documentedIn> <http://www.w3.org/2000/01/rdf-schema#label> "documentedIn" .
+<http://example.org/valuation#issuedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#SecurityClass> .
+<http://example.org/valuation#hasValuation> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/valuation#Valuation> .
+<http://example.org/valuation#currency> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#Backsolve> <http://www.w3.org/2000/01/rdf-schema#comment> "Calibrates value to the price of a recent financing round." .
+<http://example.org/valuation#hasValuation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/valuation#currency> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://example.org/valuation#roundDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/valuation#issuedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/valuation#performedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Valuation> .
+<http://example.org/valuation#valuesSecurity> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Valuation> .
+<http://example.org/valuation#Company> <http://www.w3.org/2000/01/rdf-schema#label> "Company" .
+<http://example.org/valuation#ValuationMethod> <http://www.w3.org/2000/01/rdf-schema#label> "Valuation Method" .
+<http://example.org/valuation#valuationDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://example.org/valuation#seniority> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#SecurityClass> .
+<http://example.org/valuation#usesMethod> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/valuation#amountRaised> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<http://example.org/valuation#analystEmail> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Analyst> .
+<http://example.org/valuation#analystEmail> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#amountRaised> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#discountRate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#DCF> .
+<http://example.org/valuation#volatility> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<http://example.org/valuation#seniority> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#discountRate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#volatility> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#enterpriseValue> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Valuation> .
+<http://example.org/valuation#discountRate> <http://www.w3.org/2000/01/rdf-schema#label> "discountRate" .
+<http://example.org/valuation#publishedOn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#enterpriseValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#hasValuation> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Company> .
+<http://example.org/valuation#Valuation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/valuation#DCF> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/valuation#Backsolve> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:na37e76fe59774fc990030fae06c31358b1 .
+<http://example.org/valuation#documentedIn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/valuation#issuesSecurity> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/valuation#SecurityClass> .
+<http://example.org/valuation#roundDate> <http://www.w3.org/2000/01/rdf-schema#label> "roundDate" .
+<http://example.org/valuation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<http://example.org/valuation> <http://www.w3.org/2000/01/rdf-schema#label> "Private Company Valuation Ontology" .
+<http://example.org/valuation#issuesSecurity> <http://www.w3.org/2000/01/rdf-schema#label> "issuesSecurity" .
+<http://example.org/valuation#multipleType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://example.org/valuation#raisedThrough> <http://www.w3.org/2000/01/rdf-schema#label> "raisedThrough" .
+<http://example.org/valuation#reportTitle> <http://www.w3.org/2000/01/rdf-schema#label> "title" .
+<http://example.org/valuation#Analyst> <http://www.w3.org/2000/01/rdf-schema#comment> "The person responsible for a valuation." .
+<http://example.org/valuation#Backsolve> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://example.org/valuation#ValuationMethod> .
+<http://example.org/valuation#reportTitle> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#analystEmail> <http://www.w3.org/2000/01/rdf-schema#label> "email" .
+<http://example.org/valuation#jurisdiction> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://example.org/valuation#Backsolve> <http://www.w3.org/2000/01/rdf-schema#label> "Backsolve" .
+<http://example.org/valuation#jurisdiction> <http://www.w3.org/2000/01/rdf-schema#label> "jurisdiction" .
+<http://example.org/valuation#valuesSecurity> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/valuation#SecurityClass> .
+<http://example.org/valuation#equityValue> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<http://example.org/valuation#participatesIn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://example.org/valuation#companyId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://example.org/valuation#roundDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#hasValuation> <http://www.w3.org/2000/01/rdf-schema#label> "hasValuation" .
+<http://example.org/valuation#calibratedTo> <http://www.w3.org/2000/01/rdf-schema#comment> "Anchors a method to an observed transaction." .
+<http://example.org/valuation#performedBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://example.org/valuation#Analyst> .
+<http://example.org/valuation#participatesIn> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Investor> .
+<http://example.org/valuation#valuationDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Valuation> .
+<http://example.org/valuation#sector> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Company> .
+<http://example.org/valuation#GPC> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://example.org/valuation#ValuationMethod> .
+<http://example.org/valuation#Investor> <http://www.w3.org/2000/01/rdf-schema#label> "Investor" .
+<http://example.org/valuation#valuationDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#ValuationMethod> <http://www.w3.org/2000/01/rdf-schema#comment> "A technique used to derive value." .
+<http://example.org/valuation#multipleType> <http://www.w3.org/2000/01/rdf-schema#label> "multipleType" .
+<http://example.org/valuation#usesMethod> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Valuation> .
+<http://example.org/valuation#currency> <http://www.w3.org/2000/01/rdf-schema#label> "currency" .
+<http://example.org/valuation#Backsolve> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+_:na37e76fe59774fc990030fae06c31358b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://example.org/valuation> <http://www.w3.org/2000/01/rdf-schema#comment> "A small worked example: companies, the valuations performed on them, and the methods those valuations use." .
+<http://example.org/valuation#revenue> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<http://example.org/valuation#revenue> <http://www.w3.org/2000/01/rdf-schema#label> "revenue" .
+<http://example.org/valuation#GPC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://example.org/valuation#foundedDate> <http://www.w3.org/2000/01/rdf-schema#label> "foundedDate" .
+_:na37e76fe59774fc990030fae06c31358b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:na37e76fe59774fc990030fae06c31358b4 .
+<http://example.org/valuation#sector> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://example.org/valuation#legacyCode> <http://www.w3.org/2000/01/rdf-schema#label> "legacyCode" .
+<http://example.org/valuation#foundedDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://example.org/valuation#Company> .

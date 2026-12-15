@@ -1,0 +1,987 @@
+{
+ "classes": [
+  {
+   "comment": "A class of shares or instruments, e.g. Series B Preferred.",
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#SecurityClass|dt|http://example.org/valuation#liquidationPreference",
+     "inheritedFrom": null,
+     "label": "liquidationPreference",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#decimal",
+     "uri": "http://example.org/valuation#liquidationPreference"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#SecurityClass|dt|http://example.org/valuation#seniority",
+     "inheritedFrom": null,
+     "label": "seniority",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#integer",
+     "uri": "http://example.org/valuation#seniority"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/valuation#SecurityClass",
+   "label": "Security Class",
+   "uri": "http://example.org/valuation#SecurityClass"
+  },
+  {
+   "comment": "A dated opinion of value for a company or a security class.",
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#Valuation|dt|http://example.org/valuation#enterpriseValue",
+     "inheritedFrom": null,
+     "label": "enterpriseValue",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#decimal",
+     "uri": "http://example.org/valuation#enterpriseValue"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#Valuation|dt|http://example.org/valuation#equityValue",
+     "inheritedFrom": null,
+     "label": "equityValue",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#decimal",
+     "uri": "http://example.org/valuation#equityValue"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#Valuation|dt|http://example.org/valuation#internalNote",
+     "inheritedFrom": null,
+     "label": "internalNote",
+     "range": null,
+     "rangeUri": null,
+     "uri": "http://example.org/valuation#internalNote"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#Valuation|dt|http://example.org/valuation#valuationDate",
+     "inheritedFrom": null,
+     "label": "valuationDate",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#date",
+     "uri": "http://example.org/valuation#valuationDate"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/valuation#Valuation",
+   "label": "Valuation",
+   "uri": "http://example.org/valuation#Valuation"
+  },
+  {
+   "comment": "A financing event in which securities are issued.",
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#FundingRound|dt|http://example.org/valuation#amountRaised",
+     "inheritedFrom": null,
+     "label": "amountRaised",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#decimal",
+     "uri": "http://example.org/valuation#amountRaised"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#FundingRound|dt|http://example.org/valuation#roundDate",
+     "inheritedFrom": null,
+     "label": "roundDate",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#date",
+     "uri": "http://example.org/valuation#roundDate"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/valuation#FundingRound",
+   "label": "Funding Round",
+   "uri": "http://example.org/valuation#FundingRound"
+  },
+  {
+   "comment": "A fund or individual holding securities in a company.",
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#Investor|dt|http://example.org/valuation#jurisdiction",
+     "inheritedFrom": "http://example.org/valuation#Organisation",
+     "label": "jurisdiction",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/valuation#jurisdiction"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#Investor|dt|http://example.org/valuation#organisationName",
+     "inheritedFrom": "http://example.org/valuation#Organisation",
+     "label": "name",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/valuation#organisationName"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/valuation#Investor",
+   "label": "Investor",
+   "uri": "http://example.org/valuation#Investor"
+  },
+  {
+   "comment": "A privately held operating company that can be valued.",
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#Company|dt|http://example.org/valuation#companyId",
+     "inheritedFrom": null,
+     "label": "id",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/valuation#companyId"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#Company|dt|http://example.org/valuation#currency",
+     "inheritedFrom": null,
+     "label": "currency",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/valuation#currency"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#Company|dt|http://example.org/valuation#foundedDate",
+     "inheritedFrom": null,
+     "label": "foundedDate",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#date",
+     "uri": "http://example.org/valuation#foundedDate"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#Company|dt|http://example.org/valuation#jurisdiction",
+     "inheritedFrom": "http://example.org/valuation#Organisation",
+     "label": "jurisdiction",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/valuation#jurisdiction"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#Company|dt|http://example.org/valuation#organisationName",
+     "inheritedFrom": "http://example.org/valuation#Organisation",
+     "label": "name",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/valuation#organisationName"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#Company|dt|http://example.org/valuation#revenue",
+     "inheritedFrom": null,
+     "label": "revenue",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#decimal",
+     "uri": "http://example.org/valuation#revenue"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#Company|dt|http://example.org/valuation#sector",
+     "inheritedFrom": null,
+     "label": "sector",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/valuation#sector"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/valuation#Company",
+   "label": "Company",
+   "uri": "http://example.org/valuation#Company"
+  },
+  {
+   "comment": "A technique used to derive value.",
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#ValuationMethod|dt|http://example.org/valuation#methodWeighting",
+     "inheritedFrom": null,
+     "label": "weighting",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#decimal",
+     "uri": "http://example.org/valuation#methodWeighting"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/valuation#ValuationMethod",
+   "label": "Valuation Method",
+   "uri": "http://example.org/valuation#ValuationMethod"
+  },
+  {
+   "comment": "Any legally constituted body.",
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#Organisation|dt|http://example.org/valuation#jurisdiction",
+     "inheritedFrom": null,
+     "label": "jurisdiction",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/valuation#jurisdiction"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#Organisation|dt|http://example.org/valuation#organisationName",
+     "inheritedFrom": null,
+     "label": "name",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/valuation#organisationName"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/valuation#Organisation",
+   "label": "Organisation",
+   "uri": "http://example.org/valuation#Organisation"
+  },
+  {
+   "comment": "Calibrates value to the price of a recent financing round.",
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#Backsolve|dt|http://example.org/valuation#methodWeighting",
+     "inheritedFrom": "http://example.org/valuation#ValuationMethod",
+     "label": "weighting",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#decimal",
+     "uri": "http://example.org/valuation#methodWeighting"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#Backsolve|dt|http://example.org/valuation#volatility",
+     "inheritedFrom": null,
+     "label": "volatility",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#decimal",
+     "uri": "http://example.org/valuation#volatility"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/valuation#Backsolve",
+   "label": "Backsolve",
+   "uri": "http://example.org/valuation#Backsolve"
+  },
+  {
+   "comment": "The deliverable document produced for a valuation or a round.",
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#Report|dt|http://example.org/valuation#publishedOn",
+     "inheritedFrom": null,
+     "label": "publishedOn",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "uri": "http://example.org/valuation#publishedOn"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#Report|dt|http://example.org/valuation#reportTitle",
+     "inheritedFrom": null,
+     "label": "title",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/valuation#reportTitle"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/valuation#Report",
+   "label": "Report",
+   "uri": "http://example.org/valuation#Report"
+  },
+  {
+   "comment": "The person responsible for a valuation.",
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#Analyst|dt|http://example.org/valuation#analystEmail",
+     "inheritedFrom": null,
+     "label": "email",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/valuation#analystEmail"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/valuation#Analyst",
+   "label": "Analyst",
+   "uri": "http://example.org/valuation#Analyst"
+  },
+  {
+   "comment": null,
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#DCF|dt|http://example.org/valuation#discountRate",
+     "inheritedFrom": null,
+     "label": "discountRate",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#decimal",
+     "uri": "http://example.org/valuation#discountRate"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#DCF|dt|http://example.org/valuation#methodWeighting",
+     "inheritedFrom": "http://example.org/valuation#ValuationMethod",
+     "label": "weighting",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#decimal",
+     "uri": "http://example.org/valuation#methodWeighting"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/valuation#DCF",
+   "label": "Discounted Cash Flow",
+   "uri": "http://example.org/valuation#DCF"
+  },
+  {
+   "comment": null,
+   "curie": null,
+   "datatypes": [
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#GPC|dt|http://example.org/valuation#methodWeighting",
+     "inheritedFrom": "http://example.org/valuation#ValuationMethod",
+     "label": "weighting",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#decimal",
+     "uri": "http://example.org/valuation#methodWeighting"
+    },
+    {
+     "comment": null,
+     "curie": null,
+     "id": "http://example.org/valuation#GPC|dt|http://example.org/valuation#multipleType",
+     "inheritedFrom": null,
+     "label": "multipleType",
+     "range": null,
+     "rangeUri": "http://www.w3.org/2001/XMLSchema#string",
+     "uri": "http://example.org/valuation#multipleType"
+    }
+   ],
+   "enums": [],
+   "id": "http://example.org/valuation#GPC",
+   "label": "Guideline Public Company",
+   "uri": "http://example.org/valuation#GPC"
+  }
+ ],
+ "relations": [
+  {
+   "curie": null,
+   "id": "http://example.org/valuation#Backsolve|http://example.org/valuation#calibratedTo|http://example.org/valuation#FundingRound|restriction",
+   "kind": "object",
+   "label": "calibratedTo",
+   "note": "some values from",
+   "origin": "restriction",
+   "source": "http://example.org/valuation#Backsolve",
+   "target": "http://example.org/valuation#FundingRound",
+   "uri": "http://example.org/valuation#calibratedTo"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/valuation#Backsolve|subClassOf|http://example.org/valuation#ValuationMethod|asserted",
+   "kind": "subclass",
+   "label": "subClassOf",
+   "note": null,
+   "origin": "asserted",
+   "source": "http://example.org/valuation#Backsolve",
+   "target": "http://example.org/valuation#ValuationMethod",
+   "uri": null
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/valuation#Company|http://example.org/valuation#hasValuation|http://example.org/valuation#Valuation|domain_range",
+   "kind": "object",
+   "label": "hasValuation",
+   "note": null,
+   "origin": "domain_range",
+   "source": "http://example.org/valuation#Company",
+   "target": "http://example.org/valuation#Valuation",
+   "uri": "http://example.org/valuation#hasValuation"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/valuation#Company|http://example.org/valuation#raisedThrough|http://example.org/valuation#FundingRound|domain_range",
+   "kind": "object",
+   "label": "raisedThrough",
+   "note": null,
+   "origin": "domain_range",
+   "source": "http://example.org/valuation#Company",
+   "target": "http://example.org/valuation#FundingRound",
+   "uri": "http://example.org/valuation#raisedThrough"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/valuation#Company|subClassOf|http://example.org/valuation#Organisation|asserted",
+   "kind": "subclass",
+   "label": "subClassOf",
+   "note": null,
+   "origin": "asserted",
+   "source": "http://example.org/valuation#Company",
+   "target": "http://example.org/valuation#Organisation",
+   "uri": null
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/valuation#DCF|subClassOf|http://example.org/valuation#ValuationMethod|asserted",
+   "kind": "subclass",
+   "label": "subClassOf",
+   "note": null,
+   "origin": "asserted",
+   "source": "http://example.org/valuation#DCF",
+   "target": "http://example.org/valuation#ValuationMethod",
+   "uri": null
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/valuation#FundingRound|http://example.org/valuation#documentedIn|http://example.org/valuation#Report|domain_range",
+   "kind": "object",
+   "label": "documentedIn",
+   "note": null,
+   "origin": "domain_range",
+   "source": "http://example.org/valuation#FundingRound",
+   "target": "http://example.org/valuation#Report",
+   "uri": "http://example.org/valuation#documentedIn"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/valuation#FundingRound|http://example.org/valuation#issuesSecurity|http://example.org/valuation#SecurityClass|domain_range",
+   "kind": "object",
+   "label": "issuesSecurity",
+   "note": null,
+   "origin": "domain_range",
+   "source": "http://example.org/valuation#FundingRound",
+   "target": "http://example.org/valuation#SecurityClass",
+   "uri": "http://example.org/valuation#issuesSecurity"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/valuation#GPC|subClassOf|http://example.org/valuation#ValuationMethod|asserted",
+   "kind": "subclass",
+   "label": "subClassOf",
+   "note": null,
+   "origin": "asserted",
+   "source": "http://example.org/valuation#GPC",
+   "target": "http://example.org/valuation#ValuationMethod",
+   "uri": null
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/valuation#Investor|http://example.org/valuation#participatesIn|http://example.org/valuation#FundingRound|domain_range",
+   "kind": "object",
+   "label": "participatesIn",
+   "note": null,
+   "origin": "domain_range",
+   "source": "http://example.org/valuation#Investor",
+   "target": "http://example.org/valuation#FundingRound",
+   "uri": "http://example.org/valuation#participatesIn"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/valuation#Investor|subClassOf|http://example.org/valuation#Organisation|asserted",
+   "kind": "subclass",
+   "label": "subClassOf",
+   "note": null,
+   "origin": "asserted",
+   "source": "http://example.org/valuation#Investor",
+   "target": "http://example.org/valuation#Organisation",
+   "uri": null
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/valuation#SecurityClass|http://example.org/valuation#issuedBy|http://example.org/valuation#Company|domain_range",
+   "kind": "object",
+   "label": "issuedBy",
+   "note": null,
+   "origin": "domain_range",
+   "source": "http://example.org/valuation#SecurityClass",
+   "target": "http://example.org/valuation#Company",
+   "uri": "http://example.org/valuation#issuedBy"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/valuation#Valuation|http://example.org/valuation#documentedIn|http://example.org/valuation#Report|domain_range",
+   "kind": "object",
+   "label": "documentedIn",
+   "note": null,
+   "origin": "domain_range",
+   "source": "http://example.org/valuation#Valuation",
+   "target": "http://example.org/valuation#Report",
+   "uri": "http://example.org/valuation#documentedIn"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/valuation#Valuation|http://example.org/valuation#performedBy|http://example.org/valuation#Analyst|domain_range",
+   "kind": "object",
+   "label": "performedBy",
+   "note": null,
+   "origin": "domain_range",
+   "source": "http://example.org/valuation#Valuation",
+   "target": "http://example.org/valuation#Analyst",
+   "uri": "http://example.org/valuation#performedBy"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/valuation#Valuation|http://example.org/valuation#usesMethod|http://example.org/valuation#ValuationMethod|domain_range",
+   "kind": "object",
+   "label": "usesMethod",
+   "note": null,
+   "origin": "domain_range",
+   "source": "http://example.org/valuation#Valuation",
+   "target": "http://example.org/valuation#ValuationMethod",
+   "uri": "http://example.org/valuation#usesMethod"
+  },
+  {
+   "curie": null,
+   "id": "http://example.org/valuation#Valuation|http://example.org/valuation#valuesSecurity|http://example.org/valuation#SecurityClass|domain_range",
+   "kind": "object",
+   "label": "valuesSecurity",
+   "note": null,
+   "origin": "domain_range",
+   "source": "http://example.org/valuation#Valuation",
+   "target": "http://example.org/valuation#SecurityClass",
+   "uri": "http://example.org/valuation#valuesSecurity"
+  }
+ ],
+ "search": [
+  {
+   "curie": null,
+   "detail": "A class of shares or instruments, e.g. Series B Preferred.",
+   "kind": "class",
+   "label": "Security Class",
+   "target": "http://example.org/valuation#SecurityClass"
+  },
+  {
+   "curie": null,
+   "detail": "A dated opinion of value for a company or a security class.",
+   "kind": "class",
+   "label": "Valuation",
+   "target": "http://example.org/valuation#Valuation"
+  },
+  {
+   "curie": null,
+   "detail": "A financing event in which securities are issued.",
+   "kind": "class",
+   "label": "Funding Round",
+   "target": "http://example.org/valuation#FundingRound"
+  },
+  {
+   "curie": null,
+   "detail": "A fund or individual holding securities in a company.",
+   "kind": "class",
+   "label": "Investor",
+   "target": "http://example.org/valuation#Investor"
+  },
+  {
+   "curie": null,
+   "detail": "A privately held operating company that can be valued.",
+   "kind": "class",
+   "label": "Company",
+   "target": "http://example.org/valuation#Company"
+  },
+  {
+   "curie": null,
+   "detail": "A technique used to derive value.",
+   "kind": "class",
+   "label": "Valuation Method",
+   "target": "http://example.org/valuation#ValuationMethod"
+  },
+  {
+   "curie": null,
+   "detail": "Analyst · xsd:string",
+   "kind": "datatypeProperty",
+   "label": "email",
+   "owner": "http://example.org/valuation#Analyst",
+   "target": "http://example.org/valuation#Analyst|dt|http://example.org/valuation#analystEmail"
+  },
+  {
+   "curie": null,
+   "detail": "Any legally constituted body.",
+   "kind": "class",
+   "label": "Organisation",
+   "target": "http://example.org/valuation#Organisation"
+  },
+  {
+   "curie": null,
+   "detail": "Backsolve · xsd:decimal",
+   "kind": "datatypeProperty",
+   "label": "volatility",
+   "owner": "http://example.org/valuation#Backsolve",
+   "target": "http://example.org/valuation#Backsolve|dt|http://example.org/valuation#volatility"
+  },
+  {
+   "curie": null,
+   "detail": "Backsolve → Funding Round",
+   "edgeIds": [
+    "http://example.org/valuation#Backsolve|http://example.org/valuation#calibratedTo|http://example.org/valuation#FundingRound|restriction"
+   ],
+   "kind": "objectProperty",
+   "label": "calibratedTo",
+   "target": "http://example.org/valuation#calibratedTo"
+  },
+  {
+   "curie": null,
+   "detail": "Calibrates value to the price of a recent financing round.",
+   "kind": "class",
+   "label": "Backsolve",
+   "target": "http://example.org/valuation#Backsolve"
+  },
+  {
+   "curie": null,
+   "detail": "Company · xsd:date",
+   "kind": "datatypeProperty",
+   "label": "foundedDate",
+   "owner": "http://example.org/valuation#Company",
+   "target": "http://example.org/valuation#Company|dt|http://example.org/valuation#foundedDate"
+  },
+  {
+   "curie": null,
+   "detail": "Company · xsd:decimal",
+   "kind": "datatypeProperty",
+   "label": "revenue",
+   "owner": "http://example.org/valuation#Company",
+   "target": "http://example.org/valuation#Company|dt|http://example.org/valuation#revenue"
+  },
+  {
+   "curie": null,
+   "detail": "Company · xsd:string",
+   "kind": "datatypeProperty",
+   "label": "currency",
+   "owner": "http://example.org/valuation#Company",
+   "target": "http://example.org/valuation#Company|dt|http://example.org/valuation#currency"
+  },
+  {
+   "curie": null,
+   "detail": "Company · xsd:string",
+   "kind": "datatypeProperty",
+   "label": "id",
+   "owner": "http://example.org/valuation#Company",
+   "target": "http://example.org/valuation#Company|dt|http://example.org/valuation#companyId"
+  },
+  {
+   "curie": null,
+   "detail": "Company · xsd:string",
+   "kind": "datatypeProperty",
+   "label": "sector",
+   "owner": "http://example.org/valuation#Company",
+   "target": "http://example.org/valuation#Company|dt|http://example.org/valuation#sector"
+  },
+  {
+   "curie": null,
+   "detail": "Company → Funding Round",
+   "edgeIds": [
+    "http://example.org/valuation#Company|http://example.org/valuation#raisedThrough|http://example.org/valuation#FundingRound|domain_range"
+   ],
+   "kind": "objectProperty",
+   "label": "raisedThrough",
+   "target": "http://example.org/valuation#raisedThrough"
+  },
+  {
+   "curie": null,
+   "detail": "Company → Valuation",
+   "edgeIds": [
+    "http://example.org/valuation#Company|http://example.org/valuation#hasValuation|http://example.org/valuation#Valuation|domain_range"
+   ],
+   "kind": "objectProperty",
+   "label": "hasValuation",
+   "target": "http://example.org/valuation#hasValuation"
+  },
+  {
+   "curie": null,
+   "detail": "Discounted Cash Flow · xsd:decimal",
+   "kind": "datatypeProperty",
+   "label": "discountRate",
+   "owner": "http://example.org/valuation#DCF",
+   "target": "http://example.org/valuation#DCF|dt|http://example.org/valuation#discountRate"
+  },
+  {
+   "curie": null,
+   "detail": "Funding Round · xsd:date",
+   "kind": "datatypeProperty",
+   "label": "roundDate",
+   "owner": "http://example.org/valuation#FundingRound",
+   "target": "http://example.org/valuation#FundingRound|dt|http://example.org/valuation#roundDate"
+  },
+  {
+   "curie": null,
+   "detail": "Funding Round · xsd:decimal",
+   "kind": "datatypeProperty",
+   "label": "amountRaised",
+   "owner": "http://example.org/valuation#FundingRound",
+   "target": "http://example.org/valuation#FundingRound|dt|http://example.org/valuation#amountRaised"
+  },
+  {
+   "curie": null,
+   "detail": "Funding Round → Security Class",
+   "edgeIds": [
+    "http://example.org/valuation#FundingRound|http://example.org/valuation#issuesSecurity|http://example.org/valuation#SecurityClass|domain_range"
+   ],
+   "kind": "objectProperty",
+   "label": "issuesSecurity",
+   "target": "http://example.org/valuation#issuesSecurity"
+  },
+  {
+   "curie": null,
+   "detail": "Guideline Public Company · xsd:string",
+   "kind": "datatypeProperty",
+   "label": "multipleType",
+   "owner": "http://example.org/valuation#GPC",
+   "target": "http://example.org/valuation#GPC|dt|http://example.org/valuation#multipleType"
+  },
+  {
+   "curie": null,
+   "detail": "Investor → Funding Round",
+   "edgeIds": [
+    "http://example.org/valuation#Investor|http://example.org/valuation#participatesIn|http://example.org/valuation#FundingRound|domain_range"
+   ],
+   "kind": "objectProperty",
+   "label": "participatesIn",
+   "target": "http://example.org/valuation#participatesIn"
+  },
+  {
+   "curie": null,
+   "detail": "No rdfs:domain or dcam:domainIncludes declared",
+   "kind": "datatypeProperty",
+   "label": "legacyCode",
+   "target": null,
+   "unattached": true
+  },
+  {
+   "curie": null,
+   "detail": "Organisation · xsd:string",
+   "kind": "datatypeProperty",
+   "label": "jurisdiction",
+   "owner": "http://example.org/valuation#Organisation",
+   "target": "http://example.org/valuation#Organisation|dt|http://example.org/valuation#jurisdiction"
+  },
+  {
+   "curie": null,
+   "detail": "Organisation · xsd:string",
+   "kind": "datatypeProperty",
+   "label": "name",
+   "owner": "http://example.org/valuation#Organisation",
+   "target": "http://example.org/valuation#Organisation|dt|http://example.org/valuation#organisationName"
+  },
+  {
+   "curie": null,
+   "detail": "Report · xsd:dateTime",
+   "kind": "datatypeProperty",
+   "label": "publishedOn",
+   "owner": "http://example.org/valuation#Report",
+   "target": "http://example.org/valuation#Report|dt|http://example.org/valuation#publishedOn"
+  },
+  {
+   "curie": null,
+   "detail": "Report · xsd:string",
+   "kind": "datatypeProperty",
+   "label": "title",
+   "owner": "http://example.org/valuation#Report",
+   "target": "http://example.org/valuation#Report|dt|http://example.org/valuation#reportTitle"
+  },
+  {
+   "curie": null,
+   "detail": "Security Class · xsd:decimal",
+   "kind": "datatypeProperty",
+   "label": "liquidationPreference",
+   "owner": "http://example.org/valuation#SecurityClass",
+   "target": "http://example.org/valuation#SecurityClass|dt|http://example.org/valuation#liquidationPreference"
+  },
+  {
+   "curie": null,
+   "detail": "Security Class · xsd:integer",
+   "kind": "datatypeProperty",
+   "label": "seniority",
+   "owner": "http://example.org/valuation#SecurityClass",
+   "target": "http://example.org/valuation#SecurityClass|dt|http://example.org/valuation#seniority"
+  },
+  {
+   "curie": null,
+   "detail": "Security Class → Company",
+   "edgeIds": [
+    "http://example.org/valuation#SecurityClass|http://example.org/valuation#issuedBy|http://example.org/valuation#Company|domain_range"
+   ],
+   "kind": "objectProperty",
+   "label": "issuedBy",
+   "target": "http://example.org/valuation#issuedBy"
+  },
+  {
+   "curie": null,
+   "detail": "The deliverable document produced for a valuation or a round.",
+   "kind": "class",
+   "label": "Report",
+   "target": "http://example.org/valuation#Report"
+  },
+  {
+   "curie": null,
+   "detail": "The person responsible for a valuation.",
+   "kind": "class",
+   "label": "Analyst",
+   "target": "http://example.org/valuation#Analyst"
+  },
+  {
+   "curie": null,
+   "detail": "Valuation Method · xsd:decimal",
+   "kind": "datatypeProperty",
+   "label": "weighting",
+   "owner": "http://example.org/valuation#ValuationMethod",
+   "target": "http://example.org/valuation#ValuationMethod|dt|http://example.org/valuation#methodWeighting"
+  },
+  {
+   "curie": null,
+   "detail": "Valuation · xsd:date",
+   "kind": "datatypeProperty",
+   "label": "valuationDate",
+   "owner": "http://example.org/valuation#Valuation",
+   "target": "http://example.org/valuation#Valuation|dt|http://example.org/valuation#valuationDate"
+  },
+  {
+   "curie": null,
+   "detail": "Valuation · xsd:decimal",
+   "kind": "datatypeProperty",
+   "label": "enterpriseValue",
+   "owner": "http://example.org/valuation#Valuation",
+   "target": "http://example.org/valuation#Valuation|dt|http://example.org/valuation#enterpriseValue"
+  },
+  {
+   "curie": null,
+   "detail": "Valuation · xsd:decimal",
+   "kind": "datatypeProperty",
+   "label": "equityValue",
+   "owner": "http://example.org/valuation#Valuation",
+   "target": "http://example.org/valuation#Valuation|dt|http://example.org/valuation#equityValue"
+  },
+  {
+   "curie": null,
+   "detail": "Valuation → Analyst",
+   "edgeIds": [
+    "http://example.org/valuation#Valuation|http://example.org/valuation#performedBy|http://example.org/valuation#Analyst|domain_range"
+   ],
+   "kind": "objectProperty",
+   "label": "performedBy",
+   "target": "http://example.org/valuation#performedBy"
+  },
+  {
+   "curie": null,
+   "detail": "Valuation → Report · Funding Round → Report",
+   "edgeIds": [
+    "http://example.org/valuation#Valuation|http://example.org/valuation#documentedIn|http://example.org/valuation#Report|domain_range",
+    "http://example.org/valuation#FundingRound|http://example.org/valuation#documentedIn|http://example.org/valuation#Report|domain_range"
+   ],
+   "kind": "objectProperty",
+   "label": "documentedIn",
+   "target": "http://example.org/valuation#documentedIn"
+  },
+  {
+   "curie": null,
+   "detail": "Valuation → Security Class",
+   "edgeIds": [
+    "http://example.org/valuation#Valuation|http://example.org/valuation#valuesSecurity|http://example.org/valuation#SecurityClass|domain_range"
+   ],
+   "kind": "objectProperty",
+   "label": "valuesSecurity",
+   "target": "http://example.org/valuation#valuesSecurity"
+  },
+  {
+   "curie": null,
+   "detail": "Valuation → Valuation Method",
+   "edgeIds": [
+    "http://example.org/valuation#Valuation|http://example.org/valuation#usesMethod|http://example.org/valuation#ValuationMethod|domain_range"
+   ],
+   "kind": "objectProperty",
+   "label": "usesMethod",
+   "target": "http://example.org/valuation#usesMethod"
+  },
+  {
+   "curie": null,
+   "detail": "Valuation",
+   "kind": "datatypeProperty",
+   "label": "internalNote",
+   "owner": "http://example.org/valuation#Valuation",
+   "target": "http://example.org/valuation#Valuation|dt|http://example.org/valuation#internalNote"
+  },
+  {
+   "curie": null,
+   "detail": "http://example.org/valuation#DCF",
+   "kind": "class",
+   "label": "Discounted Cash Flow",
+   "target": "http://example.org/valuation#DCF"
+  },
+  {
+   "curie": null,
+   "detail": "http://example.org/valuation#GPC",
+   "kind": "class",
+   "label": "Guideline Public Company",
+   "target": "http://example.org/valuation#GPC"
+  }
+ ],
+ "stats": {
+  "classes": 12,
+  "datatypeProperties": 23,
+  "enumValues": 0,
+  "enumerations": 0,
+  "objectProperties": 10,
+  "objectRelations": 11,
+  "subclassRelations": 5,
+  "totalRelationships": 16
+ },
+ "title": "Private Company Valuation Ontology",
+ "unattached": [
+  {
+   "comment": null,
+   "curie": null,
+   "kind": "datatype",
+   "label": "legacyCode",
+   "reason": "No rdfs:domain or dcam:domainIncludes declared",
+   "uri": "http://example.org/valuation#legacyCode"
+  }
+ ],
+ "warnings": [
+  "1 property could not be attached to a class (missing domain/range). They are still searchable."
+ ]
+}

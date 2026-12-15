@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <owl:Ontology rdf:about="http://example.org/manufacturing">
+    <rdfs:label>Factory Maintenance Ontology</rdfs:label>
+  </owl:Ontology>
+  <owl:DatatypeProperty rdf:about="http://example.org/manufacturing#installedOn">
+    <rdfs:label>installedOn</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/manufacturing#Asset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://example.org/manufacturing#siteCode">
+    <rdfs:label>siteCode</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/manufacturing#Plant"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://example.org/manufacturing#partNumber">
+    <rdfs:label>partNumber</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/manufacturing#Part"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:Class rdf:about="http://example.org/manufacturing#Repair">
+    <rdfs:subClassOf rdf:resource="http://example.org/manufacturing#MaintenanceEvent"/>
+    <rdfs:label>Repair</rdfs:label>
+  </owl:Class>
+  <owl:DatatypeProperty rdf:about="http://example.org/manufacturing#eventDate">
+    <rdfs:label>eventDate</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/manufacturing#MaintenanceEvent"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://example.org/manufacturing#throughput">
+    <rdfs:label>throughput</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/manufacturing#ProductionLine"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://example.org/manufacturing#downtime">
+    <rdfs:label>downtimeMinutes</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/manufacturing#MaintenanceEvent"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://example.org/manufacturing#serial">
+    <rdfs:label>serialNumber</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/manufacturing#Machine"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:Class rdf:about="http://example.org/manufacturing#Inspection">
+    <rdfs:subClassOf rdf:resource="http://example.org/manufacturing#MaintenanceEvent"/>
+    <rdfs:label>Inspection</rdfs:label>
+  </owl:Class>
+  <owl:DatatypeProperty rdf:about="http://example.org/manufacturing#assetTag">
+    <rdfs:label>assetTag</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/manufacturing#Asset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://example.org/manufacturing#certifiedFor">
+    <rdfs:label>certification</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/manufacturing#Technician"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:Class rdf:about="http://example.org/manufacturing#Asset">
+    <rdfs:label>Asset</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/manufacturing#Machine">
+    <rdfs:subClassOf rdf:resource="http://example.org/manufacturing#Asset"/>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="nf9f09155df8748df820f949b9a853002b3">
+        <owl:onProperty rdf:resource="http://example.org/manufacturing#hasPart"/>
+        <owl:someValuesFrom rdf:resource="http://example.org/manufacturing#Part"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="nf9f09155df8748df820f949b9a853002b4">
+        <owl:onProperty rdf:resource="http://example.org/manufacturing#underwent"/>
+        <owl:allValuesFrom rdf:resource="http://example.org/manufacturing#MaintenanceEvent"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:label>Machine</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/manufacturing#Part">
+    <rdfs:label>Part</rdfs:label>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="nf9f09155df8748df820f949b9a853002b5">
+        <owl:onProperty rdf:resource="http://example.org/manufacturing#suppliedBy"/>
+        <owl:someValuesFrom rdf:resource="http://example.org/manufacturing#Supplier"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/manufacturing#Plant">
+    <rdfs:subClassOf rdf:resource="http://example.org/manufacturing#Asset"/>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="nf9f09155df8748df820f949b9a853002b1">
+        <owl:onProperty rdf:resource="http://example.org/manufacturing#contains"/>
+        <owl:someValuesFrom rdf:resource="http://example.org/manufacturing#ProductionLine"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:label>Plant</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="http://example.org/manufacturing#hasPart">
+    <rdfs:label>hasPart</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="http://example.org/manufacturing#Technician">
+    <rdfs:label>Technician</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/manufacturing#ProductionLine">
+    <rdfs:subClassOf rdf:resource="http://example.org/manufacturing#Asset"/>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="nf9f09155df8748df820f949b9a853002b2">
+        <owl:onProperty rdf:resource="http://example.org/manufacturing#contains"/>
+        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+        <owl:onClass rdf:resource="http://example.org/manufacturing#Machine"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+    <rdfs:label>Production Line</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://example.org/manufacturing#MaintenanceEvent">
+    <rdfs:label>Maintenance Event</rdfs:label>
+    <rdfs:subClassOf>
+      <owl:Restriction rdf:nodeID="nf9f09155df8748df820f949b9a853002b6">
+        <owl:onProperty rdf:resource="http://example.org/manufacturing#carriedOutBy"/>
+        <owl:someValuesFrom rdf:resource="http://example.org/manufacturing#Technician"/>
+      </owl:Restriction>
+    </rdfs:subClassOf>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="http://example.org/manufacturing#contains">
+    <rdfs:label>contains</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://example.org/manufacturing#carriedOutBy">
+    <rdfs:label>carriedOutBy</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="http://example.org/manufacturing#Supplier">
+    <rdfs:label>Supplier</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="http://example.org/manufacturing#underwent">
+    <rdfs:label>underwent</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://example.org/manufacturing#suppliedBy">
+    <rdfs:label>suppliedBy</rdfs:label>
+  </owl:ObjectProperty>
+</rdf:RDF>

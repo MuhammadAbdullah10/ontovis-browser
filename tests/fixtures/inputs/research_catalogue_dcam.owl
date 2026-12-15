@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:dcam="http://purl.org/dc/dcam/"
+  xmlns:rc="http://example.org/research-catalogue#"
+>
+  <rdf:Property rdf:about="http://example.org/research-catalogue#accessLevel">
+    <rdfs:label xml:lang="en">accessLevel</rdfs:label>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Dataset"/>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Software"/>
+    <dcam:rangeIncludes rdf:resource="http://example.org/research-catalogue#AccessLevel"/>
+  </rdf:Property>
+  <rdf:Property rdf:about="http://example.org/research-catalogue#producedBy">
+    <rdfs:label xml:lang="en">producedBy</rdfs:label>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Publication"/>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Dataset"/>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Software"/>
+    <dcam:rangeIncludes rdf:resource="http://example.org/research-catalogue#Project"/>
+  </rdf:Property>
+  <rdf:Property rdf:about="http://example.org/research-catalogue#doi">
+    <rdfs:label xml:lang="en">doi</rdfs:label>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Publication"/>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Dataset"/>
+    <dcam:rangeIncludes rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Property>
+  <rdf:Property rdf:about="http://example.org/research-catalogue#name">
+    <rdfs:label xml:lang="en">name</rdfs:label>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Agent"/>
+    <dcam:rangeIncludes rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Property>
+  <owl:DatatypeProperty rdf:about="http://example.org/research-catalogue#orcid">
+    <rdfs:label xml:lang="en">orcid</rdfs:label>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Person"/>
+    <dcam:rangeIncludes rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </owl:DatatypeProperty>
+  <rc:PublicationStatus rdf:about="http://example.org/research-catalogue#Retracted">
+    <rdfs:label xml:lang="en">Retracted</rdfs:label>
+    <rdfs:comment xml:lang="en">Withdrawn after publication.</rdfs:comment>
+  </rc:PublicationStatus>
+  <owl:ObjectProperty rdf:about="http://example.org/research-catalogue#fundedBy">
+    <rdfs:label xml:lang="en">fundedBy</rdfs:label>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Project"/>
+    <dcam:rangeIncludes rdf:resource="http://example.org/research-catalogue#Grant"/>
+  </owl:ObjectProperty>
+  <rdf:Property rdf:about="http://example.org/research-catalogue#awardedBy">
+    <rdfs:label xml:lang="en">awardedBy</rdfs:label>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Grant"/>
+    <dcam:rangeIncludes rdf:resource="http://example.org/research-catalogue#Organisation"/>
+  </rdf:Property>
+  <rdf:Property rdf:about="http://example.org/research-catalogue#creator">
+    <rdfs:label xml:lang="en">creator</rdfs:label>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Output"/>
+    <dcam:rangeIncludes rdf:resource="http://example.org/research-catalogue#Person"/>
+    <dcam:rangeIncludes rdf:resource="http://example.org/research-catalogue#Organisation"/>
+  </rdf:Property>
+  <rdf:Property rdf:about="http://example.org/research-catalogue#memberOf">
+    <rdfs:label xml:lang="en">memberOf</rdfs:label>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Person"/>
+    <dcam:rangeIncludes rdf:resource="http://example.org/research-catalogue#Organisation"/>
+    <dcam:rangeIncludes rdf:resource="http://example.org/research-catalogue#Project"/>
+  </rdf:Property>
+  <rdf:Property rdf:about="http://example.org/research-catalogue#issued">
+    <rdfs:label xml:lang="en">issued</rdfs:label>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Output"/>
+    <dcam:rangeIncludes rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Property>
+  <rdf:Property rdf:about="http://example.org/research-catalogue#title">
+    <rdfs:label xml:lang="en">title</rdfs:label>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Output"/>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Project"/>
+    <dcam:rangeIncludes rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Property>
+  <rdf:Property rdf:about="http://example.org/research-catalogue#cites">
+    <rdfs:label xml:lang="en">cites</rdfs:label>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Publication"/>
+    <dcam:rangeIncludes rdf:resource="http://example.org/research-catalogue#Output"/>
+  </rdf:Property>
+  <rc:PublicationStatus rdf:about="http://example.org/research-catalogue#Published">
+    <rdfs:label xml:lang="en">Published</rdfs:label>
+  </rc:PublicationStatus>
+  <rdf:Property rdf:about="http://example.org/research-catalogue#version">
+    <rdfs:label xml:lang="en">version</rdfs:label>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Software"/>
+    <dcam:rangeIncludes rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Property>
+  <rc:PublicationStatus rdf:about="http://example.org/research-catalogue#InReview">
+    <rdfs:label xml:lang="en">In review</rdfs:label>
+  </rc:PublicationStatus>
+  <rdf:Property rdf:about="http://example.org/research-catalogue#licence">
+    <rdfs:label xml:lang="en">licence</rdfs:label>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Dataset"/>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Software"/>
+    <dcam:rangeIncludes rdf:resource="http://example.org/research-catalogue#Licence"/>
+  </rdf:Property>
+  <owl:Ontology rdf:about="http://example.org/research-catalogue">
+    <dcterms:title xml:lang="en">Research Catalogue (DCAM style)</dcterms:title>
+  </owl:Ontology>
+  <rdf:Property rdf:about="http://example.org/research-catalogue#status">
+    <rdfs:label xml:lang="en">status</rdfs:label>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Publication"/>
+    <dcam:rangeIncludes rdf:resource="http://example.org/research-catalogue#PublicationStatus"/>
+  </rdf:Property>
+  <rc:PublicationStatus rdf:about="http://example.org/research-catalogue#Draft">
+    <rdfs:label xml:lang="en">Draft</rdfs:label>
+  </rc:PublicationStatus>
+  <rdf:Property rdf:about="http://example.org/research-catalogue#amount">
+    <rdfs:label xml:lang="en">amount</rdfs:label>
+    <dcam:domainIncludes rdf:resource="http://example.org/research-catalogue#Grant"/>
+    <dcam:rangeIncludes rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Property>
+  <rc:PublicationStatus rdf:about="http://example.org/research-catalogue#Preprint">
+    <rdfs:label xml:lang="en">Preprint</rdfs:label>
+  </rc:PublicationStatus>
+  <rdfs:Class rdf:about="http://example.org/research-catalogue#Software">
+    <rdfs:label xml:lang="en">Software</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/research-catalogue#Output"/>
+  </rdfs:Class>
+  <rdfs:Class rdf:about="http://example.org/research-catalogue#Dataset">
+    <rdfs:label xml:lang="en">Dataset</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/research-catalogue#Output"/>
+  </rdfs:Class>
+  <rdf:Description rdf:about="http://example.org/research-catalogue#Closed">
+    <rdfs:label xml:lang="en">Closed</rdfs:label>
+  </rdf:Description>
+  <rdfs:Class rdf:about="http://example.org/research-catalogue#Publication">
+    <rdfs:label xml:lang="en">Publication</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/research-catalogue#Output"/>
+  </rdfs:Class>
+  <rdfs:Class rdf:about="http://example.org/research-catalogue#AccessLevel">
+    <rdfs:label xml:lang="en">Access Level</rdfs:label>
+    <owl:equivalentClass>
+      <owl:Class rdf:nodeID="nbcc1e4f1b769444faa466ec913db1153b1">
+        <owl:oneOf rdf:parseType="Collection">
+          <rdf:Description rdf:about="http://example.org/research-catalogue#Open"/>
+          <rdf:Description rdf:about="http://example.org/research-catalogue#Embargoed"/>
+          <rdf:Description rdf:about="http://example.org/research-catalogue#Restricted"/>
+          <rdf:Description rdf:about="http://example.org/research-catalogue#Closed"/>
+        </owl:oneOf>
+      </owl:Class>
+    </owl:equivalentClass>
+  </rdfs:Class>
+  <rdfs:Class rdf:about="http://example.org/research-catalogue#Agent">
+    <rdfs:label xml:lang="en">Agent</rdfs:label>
+  </rdfs:Class>
+  <rdfs:Class rdf:about="http://example.org/research-catalogue#Organisation">
+    <rdfs:label xml:lang="en">Organisation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/research-catalogue#Agent"/>
+  </rdfs:Class>
+  <rdfs:Class rdf:about="http://example.org/research-catalogue#PublicationStatus">
+    <rdfs:label xml:lang="en">Publication Status</rdfs:label>
+    <rdfs:comment xml:lang="en">Where a publication is in its lifecycle.</rdfs:comment>
+  </rdfs:Class>
+  <rdfs:Class rdf:about="http://example.org/research-catalogue#Licence">
+    <rdfs:label xml:lang="en">Licence</rdfs:label>
+  </rdfs:Class>
+  <rdfs:Class rdf:about="http://example.org/research-catalogue#Output">
+    <rdfs:label xml:lang="en">Research Output</rdfs:label>
+  </rdfs:Class>
+  <rdf:Description rdf:about="http://example.org/research-catalogue#Restricted">
+    <rdfs:label xml:lang="en">Restricted</rdfs:label>
+  </rdf:Description>
+  <rdfs:Class rdf:about="http://example.org/research-catalogue#Project">
+    <rdfs:label xml:lang="en">Project</rdfs:label>
+  </rdfs:Class>
+  <rdfs:Class rdf:about="http://example.org/research-catalogue#Person">
+    <rdfs:label xml:lang="en">Person</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/research-catalogue#Agent"/>
+  </rdfs:Class>
+  <rdf:Description rdf:about="http://example.org/research-catalogue#Embargoed">
+    <rdfs:label xml:lang="en">Embargoed</rdfs:label>
+  </rdf:Description>
+  <rdfs:Class rdf:about="http://example.org/research-catalogue#Grant">
+    <rdfs:label xml:lang="en">Grant</rdfs:label>
+  </rdfs:Class>
+  <rdf:Description rdf:about="http://example.org/research-catalogue#Open">
+    <rdfs:label xml:lang="en">Open</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

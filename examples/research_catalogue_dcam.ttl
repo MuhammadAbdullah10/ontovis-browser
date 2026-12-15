@@ -1,0 +1,131 @@
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcam:    <http://purl.org/dc/dcam/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rc:      <http://example.org/research-catalogue#> .
+
+# A small research-output catalogue modelled in the DCMI style:
+# no rdfs:domain / rdfs:range anywhere. Domains and ranges are given only with
+# dcam:domainIncludes / dcam:rangeIncludes, which may be repeated.
+
+<http://example.org/research-catalogue>
+    a owl:Ontology ;
+    dcterms:title "Research Catalogue (DCAM style)"@en .
+
+# ---------------------------------------------------------------- classes
+rc:Agent        a rdfs:Class ; rdfs:label "Agent"@en .
+rc:Person       a rdfs:Class ; rdfs:label "Person"@en ; rdfs:subClassOf rc:Agent .
+rc:Organisation a rdfs:Class ; rdfs:label "Organisation"@en ; rdfs:subClassOf rc:Agent .
+rc:Project      a rdfs:Class ; rdfs:label "Project"@en .
+rc:Output       a rdfs:Class ; rdfs:label "Research Output"@en .
+rc:Publication  a rdfs:Class ; rdfs:label "Publication"@en ; rdfs:subClassOf rc:Output .
+rc:Dataset      a rdfs:Class ; rdfs:label "Dataset"@en ; rdfs:subClassOf rc:Output .
+rc:Software     a rdfs:Class ; rdfs:label "Software"@en ; rdfs:subClassOf rc:Output .
+rc:Grant        a rdfs:Class ; rdfs:label "Grant"@en .
+rc:Licence      a rdfs:Class ; rdfs:label "Licence"@en .
+
+# ----------------------------------------------------------- enumerations
+# DCAM / schema.org style: the values are individuals typed with the class.
+rc:PublicationStatus a rdfs:Class ;
+    rdfs:label "Publication Status"@en ;
+    rdfs:comment "Where a publication is in its lifecycle."@en .
+rc:Draft     a rc:PublicationStatus ; rdfs:label "Draft"@en .
+rc:Preprint  a rc:PublicationStatus ; rdfs:label "Preprint"@en .
+rc:InReview  a rc:PublicationStatus ; rdfs:label "In review"@en .
+rc:Published a rc:PublicationStatus ; rdfs:label "Published"@en .
+rc:Retracted a rc:PublicationStatus ; rdfs:label "Retracted"@en ;
+    rdfs:comment "Withdrawn after publication."@en .
+
+# OWL style: a closed list with owl:oneOf (order is kept).
+rc:AccessLevel a rdfs:Class ;
+    rdfs:label "Access Level"@en ;
+    owl:equivalentClass [ a owl:Class ;
+        owl:oneOf ( rc:Open rc:Embargoed rc:Restricted rc:Closed ) ] .
+rc:Open       rdfs:label "Open"@en .
+rc:Embargoed  rdfs:label "Embargoed"@en .
+rc:Restricted rdfs:label "Restricted"@en .
+rc:Closed     rdfs:label "Closed"@en .
+
+# ------------------------------------------------ relationships (objects)
+rc:creator a rdf:Property ;
+    rdfs:label "creator"@en ;
+    dcam:domainIncludes rc:Output ;
+    dcam:rangeIncludes  rc:Person , rc:Organisation .
+
+rc:producedBy a rdf:Property ;
+    rdfs:label "producedBy"@en ;
+    dcam:domainIncludes rc:Publication , rc:Dataset , rc:Software ;
+    dcam:rangeIncludes  rc:Project .
+
+rc:fundedBy a owl:ObjectProperty ;
+    rdfs:label "fundedBy"@en ;
+    dcam:domainIncludes rc:Project ;
+    dcam:rangeIncludes  rc:Grant .
+
+rc:awardedBy a rdf:Property ;
+    rdfs:label "awardedBy"@en ;
+    dcam:domainIncludes rc:Grant ;
+    dcam:rangeIncludes  rc:Organisation .
+
+rc:memberOf a rdf:Property ;
+    rdfs:label "memberOf"@en ;
+    dcam:domainIncludes rc:Person ;
+    dcam:rangeIncludes  rc:Organisation , rc:Project .
+
+rc:licence a rdf:Property ;
+    rdfs:label "licence"@en ;
+    dcam:domainIncludes rc:Dataset , rc:Software ;
+    dcam:rangeIncludes  rc:Licence .
+
+rc:cites a rdf:Property ;
+    rdfs:label "cites"@en ;
+    dcam:domainIncludes rc:Publication ;
+    dcam:rangeIncludes  rc:Output .
+
+rc:status a rdf:Property ;
+    rdfs:label "status"@en ;
+    dcam:domainIncludes rc:Publication ;
+    dcam:rangeIncludes  rc:PublicationStatus .
+
+rc:accessLevel a rdf:Property ;
+    rdfs:label "accessLevel"@en ;
+    dcam:domainIncludes rc:Dataset , rc:Software ;
+    dcam:rangeIncludes  rc:AccessLevel .
+
+# ------------------------------------------------ attributes (literals)
+rc:title a rdf:Property ;
+    rdfs:label "title"@en ;
+    dcam:domainIncludes rc:Output , rc:Project ;
+    dcam:rangeIncludes  xsd:string .
+
+rc:name a rdf:Property ;
+    rdfs:label "name"@en ;
+    dcam:domainIncludes rc:Agent ;
+    dcam:rangeIncludes  xsd:string .
+
+rc:orcid a owl:DatatypeProperty ;
+    rdfs:label "orcid"@en ;
+    dcam:domainIncludes rc:Person ;
+    dcam:rangeIncludes  xsd:anyURI .
+
+rc:doi a rdf:Property ;
+    rdfs:label "doi"@en ;
+    dcam:domainIncludes rc:Publication , rc:Dataset ;
+    dcam:rangeIncludes  xsd:string .
+
+rc:issued a rdf:Property ;
+    rdfs:label "issued"@en ;
+    dcam:domainIncludes rc:Output ;
+    dcam:rangeIncludes  xsd:date .
+
+rc:amount a rdf:Property ;
+    rdfs:label "amount"@en ;
+    dcam:domainIncludes rc:Grant ;
+    dcam:rangeIncludes  xsd:decimal .
+
+rc:version a rdf:Property ;
+    rdfs:label "version"@en ;
+    dcam:domainIncludes rc:Software ;
+    dcam:rangeIncludes  xsd:string .

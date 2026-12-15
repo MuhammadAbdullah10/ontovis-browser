@@ -1,0 +1,169 @@
+{
+  "style": {
+    "theme": {
+      "ink": "#0F1D2A",
+      "ink2": "#33475B",
+      "muted": "#6B7C8C",
+      "hairline": "#DEE5EB",
+      "surface": "#FFFFFF",
+      "surfaceAlt": "#F7F9FB",
+      "canvas": "#F4F6F8",
+      "canvasDot": "#DCE3E9",
+      "accent": "#0E7C86",
+      "path": "#C0405E",
+      "warn": "#B4741E",
+      "class": {
+        "fill": "#DCE9F5",
+        "border": "#2A6294",
+        "font": "#12354F",
+        "hoverFill": "#CFE1F2"
+      },
+      "datatype": {
+        "fill": "#FAECD4",
+        "border": "#B4741E",
+        "font": "#6B4310",
+        "hoverFill": "#F6E1BC"
+      },
+      "enum": {
+        "fill": "#E2F1E6",
+        "border": "#3D8058",
+        "font": "#1F4D31",
+        "hoverFill": "#D2EADA"
+      },
+      "edge": {
+        "object": "#8697A6",
+        "objectLabel": "#4A5C6B",
+        "subclass": "#8E86B8",
+        "attribute": "#C9A26B",
+        "enum": "#7FB08F",
+        "dim": "#D5DDE3"
+      }
+    },
+    "network": {
+      "class_node": {
+        "shape": "box",
+        "borderWidth": 1.6,
+        "margin": {
+          "top": 10,
+          "bottom": 10,
+          "left": 14,
+          "right": 14
+        },
+        "font_size": 15,
+        "shadow_size": 10
+      },
+      "datatype_node": {
+        "shape": "diamond",
+        "size": 12,
+        "borderWidth": 1.4,
+        "font_size": 12
+      },
+      "physics": {
+        "solver": "forceAtlas2Based",
+        "gravitationalConstant": -78,
+        "centralGravity": 0.012,
+        "springLength": 230,
+        "springConstant": 0.07,
+        "damping": 0.55,
+        "avoidOverlap": 0.72,
+        "stabilization_iterations": 320
+      },
+      "layout": {
+        "attribute_radius": 150,
+        "attribute_radius_per_item": 11,
+        "attribute_spread_degrees": 210,
+        "attribute_min_spacing": 74,
+        "attribute_stagger": 38,
+        "attribute_max_radius": 520,
+        "enum_max_nodes": 40
+      }
+    }
+  },
+  "cssTokens": {
+    "--ink": [
+      "ink"
+    ],
+    "--ink-2": [
+      "ink2"
+    ],
+    "--muted": [
+      "muted"
+    ],
+    "--hairline": [
+      "hairline"
+    ],
+    "--surface": [
+      "surface"
+    ],
+    "--surface-alt": [
+      "surfaceAlt"
+    ],
+    "--canvas": [
+      "canvas"
+    ],
+    "--canvas-dot": [
+      "canvasDot"
+    ],
+    "--accent": [
+      "accent"
+    ],
+    "--path": [
+      "path"
+    ],
+    "--warn": [
+      "warn"
+    ],
+    "--class-fill": [
+      "class",
+      "fill"
+    ],
+    "--class-border": [
+      "class",
+      "border"
+    ],
+    "--class-font": [
+      "class",
+      "font"
+    ],
+    "--dt-fill": [
+      "datatype",
+      "fill"
+    ],
+    "--dt-border": [
+      "datatype",
+      "border"
+    ],
+    "--dt-font": [
+      "datatype",
+      "font"
+    ],
+    "--enum-fill": [
+      "enum",
+      "fill"
+    ],
+    "--enum-border": [
+      "enum",
+      "border"
+    ],
+    "--enum-font": [
+      "enum",
+      "font"
+    ],
+    "--edge": [
+      "edge",
+      "object"
+    ],
+    "--edge-subclass": [
+      "edge",
+      "subclass"
+    ],
+    "--edge-attr": [
+      "edge",
+      "attribute"
+    ],
+    "--edge-enum": [
+      "edge",
+      "enum"
+    ]
+  }
+}
